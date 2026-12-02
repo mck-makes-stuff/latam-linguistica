@@ -27,6 +27,37 @@ const guardarPosicion = () => {
 if (deVuelta) scrollTo({ top: guardado?.y || 0, behavior: "instant" });
 else scrollTo(0, 0);
 
+// --- Logo sobre el telón ------------------------------------------------------------
+// Aparece grande en crema sobre las cortinas cerradas y, mientras se abren, vuela a su
+// sitio en el encabezado, encogiéndose y tomando el color de la tinta.
+const telon = document.querySelector(".logo-telon");
+const logoFijo = document.querySelector(".marca .logo");
+if (telon && !deVuelta && !reducido) {
+  const T = 2250; // ms desde que empieza a cargar la página: aparece 0,15–0,65 s, vuela 1,1–2,25 s
+  const ahora = performance.now();
+  if (ahora < 1000) {
+    Object.assign(logoFijo.style, { animation: "none", opacity: "0" }); // lo sustituye el logo en vuelo hasta que aterriza
+    const fin = logoFijo.getBoundingClientRect();
+    const ini = telon.getBoundingClientRect();
+    const desde = `translate(${ini.left - fin.left}px, ${ini.top - fin.top}px) scale(${ini.width / fin.width})`;
+    Object.assign(telon.style, { animation: "none", translate: "none", left: `${fin.left}px`, top: `${fin.top}px`,
+      width: `${fin.width}px`, height: `${fin.height}px`, transformOrigin: "0 0" });
+    const crema = getComputedStyle(document.documentElement).getPropertyValue("--crema").trim();
+    const tinta = getComputedStyle(document.documentElement).getPropertyValue("--tinta").trim();
+    const o = (ms) => ms / T;
+    const vuelo = telon.animate([
+      { offset: 0, opacity: 0, transform: desde, backgroundColor: crema },
+      { offset: o(150), opacity: 0, transform: desde, backgroundColor: crema, easing: "ease-out" },
+      { offset: o(650), opacity: 1, transform: desde, backgroundColor: crema },
+      { offset: o(1100), opacity: 1, transform: desde, backgroundColor: crema, easing: "cubic-bezier(.65, 0, .25, 1)" },
+      { offset: o(1550), backgroundColor: crema }, // sigue en crema mientras pasa sobre las cortinas
+      { offset: o(1850), backgroundColor: tinta },
+      { offset: 1, opacity: 1, transform: "none", backgroundColor: tinta },
+    ], { duration: T, delay: -ahora, fill: "forwards" });
+    vuelo.finished.then(() => { logoFijo.style.animation = "none"; logoFijo.style.opacity = "1"; telon.remove(); });
+  }
+} else telon?.remove();
+
 // --- Apertura: la palabra cambia de país en país ----------------------------------
 // No depende de los datos: las palabras salen a su hora aunque el mapa tarde en descargarse.
 const giro = [["cabrita", "CHL", "Chile"], ["pochoclo", "ARG", "Argentina"], ["pororó", "PRY", "Paraguay"], ["cancha", "PER", "Perú"],
@@ -57,7 +88,7 @@ function siguientePalabra() {
 mostrar();
 
 // La pregunta termina de aparecer a los ~2,3 s; luego 2 s para pensar la respuesta propia
-const PAUSA = deVuelta ? 0 : 4300, INTERVALO = 1500;
+const PAUSA = deVuelta ? 0 : 4850, INTERVALO = 1500;
 if (deVuelta) bajar.classList.add("visible");
 if (!reducido) {
   let reloj = null;

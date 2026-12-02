@@ -215,13 +215,13 @@ th { font-weight: 600; background: var(--crema); }
 .apertura { position: relative; height: calc(100svh - var(--alto-encabezado, 56px)); min-height: 520px; display: grid; place-items: center; overflow: hidden;
   background: var(--crema); text-align: center; padding: 0 16px; }
 .cortina { position: absolute; top: 0; bottom: 0; width: 50.2%; background: var(--tinta); z-index: 3;
-  animation: 1.15s cubic-bezier(.75, 0, .2, 1) .55s forwards; }
+  animation: 1.15s cubic-bezier(.75, 0, .2, 1) 1.1s forwards; }
 .cortina.izquierda { left: 0; animation-name: abrir-izquierda; box-shadow: inset -2px 0 0 var(--tostado); }
 .cortina.derecha { right: 0; animation-name: abrir-derecha; box-shadow: inset 2px 0 0 var(--tostado); }
 @keyframes abrir-izquierda { to { transform: translateX(-101%); } }
 @keyframes abrir-derecha { to { transform: translateX(101%); } }
 .apertura-mapa { position: absolute; inset: 6svh 0; width: 100%; height: 88svh; z-index: 0; opacity: 0; pointer-events: none;
-  animation: aparecer-mapa 1.2s ease-out 1.6s forwards; }
+  animation: aparecer-mapa 1.2s ease-out 2.15s forwards; }
 .apertura-mapa .pais { transition: fill .6s ease; stroke: var(--crema); }
 .apertura-mapa .pais.contexto { fill: transparent; }
 .apertura-mapa .recuadro-fondo { fill: transparent; stroke: var(--linea); }
@@ -229,10 +229,10 @@ th { font-weight: 600; background: var(--crema); }
 @keyframes aparecer-mapa { to { opacity: .55; } }
 .apertura-centro { position: relative; z-index: 1; }
 .apertura-centro > * { opacity: 0; transform: translateY(10px); animation: aparecer .7s ease-out forwards; }
-.apertura-etiqueta { animation-delay: 1.3s !important; font: 400 .85rem var(--fuente-mono); color: var(--tinta-suave); margin: 0 0 1rem; }
-.apertura-pregunta { animation-delay: 1.35s !important; font-size: clamp(2.6rem, 8vw, 6rem); font-weight: 800; font-stretch: 115%; letter-spacing: -.03em; line-height: 1; margin: 0; }
-.apertura-definicion { animation-delay: 1.6s !important; font-size: clamp(1.15rem, 2.2vw, 1.5rem); color: var(--tinta-suave); max-width: 34ch; margin: 1rem auto 2.2rem; }
-.apertura-palabra { animation-delay: 1.6s !important; display: flex; flex-direction: column; align-items: center; gap: .3rem; margin: 0 0 2.4rem; min-height: 6.5rem; }
+.apertura-etiqueta { animation-delay: 1.85s !important; font: 400 .85rem var(--fuente-mono); color: var(--tinta-suave); margin: 0 0 1rem; }
+.apertura-pregunta { animation-delay: 1.9s !important; font-size: clamp(2.6rem, 8vw, 6rem); font-weight: 800; font-stretch: 115%; letter-spacing: -.03em; line-height: 1; margin: 0; }
+.apertura-definicion { animation-delay: 2.15s !important; font-size: clamp(1.15rem, 2.2vw, 1.5rem); color: var(--tinta-suave); max-width: 34ch; margin: 1rem auto 2.2rem; }
+.apertura-palabra { animation-delay: 2.15s !important; display: flex; flex-direction: column; align-items: center; gap: .3rem; margin: 0 0 2.4rem; min-height: 6.5rem; }
 .apertura-palabra span { display: inline-flex; align-items: center; gap: .35em; font: 600 clamp(2rem, 5.5vw, 3.8rem)/1.1 var(--fuente-titulo); letter-spacing: -.02em; transition: opacity .25s; }
 .apertura-palabra span::before { content: ""; width: .42em; height: .42em; border-radius: 2px; background: var(--c, var(--var-otras)); transition: background .25s; }
 .apertura-palabra small { font: 400 1.1rem var(--fuente-texto); color: var(--tinta-suave); transition: opacity .25s; }
@@ -245,6 +245,17 @@ th { font-weight: 600; background: var(--crema); }
 @keyframes latir { 50% { transform: translateY(5px); } }
 /* De vuelta en la portada durante la misma visita: sin cortinas ni entradas animadas */
 .de-vuelta .cortina { display: none; }
+/* El logo sobre el telón: aparece en crema y, al abrirse las cortinas, vuela a su sitio en el encabezado.
+   Sin JavaScript se desvanece y el logo del encabezado aparece al terminar la apertura. */
+.logo-telon { position: fixed; z-index: 30; pointer-events: none; opacity: 0; background-color: var(--crema);
+  -webkit-mask: url(../img/logo.png) center / contain no-repeat; mask: url(../img/logo.png) center / contain no-repeat;
+  width: min(44vmin, 360px); aspect-ratio: 800 / 735; left: 50%; top: 55%; translate: -50% -50%;
+  animation: logo-sin-js 2s ease 0.15s forwards; }
+@keyframes logo-sin-js { 25% { opacity: 1; } 50% { opacity: 1; } to { opacity: 0; } }
+.con-apertura .marca .logo { opacity: 0; animation: aparecer-logo .4s ease 2.1s forwards; }
+@keyframes aparecer-logo { to { opacity: 1; } }
+.de-vuelta .logo-telon { display: none; }
+.de-vuelta .con-apertura .marca .logo { opacity: 1; animation: none; }
 .de-vuelta .apertura-mapa { animation: none; opacity: .55; }
 .de-vuelta .apertura-centro > *, .de-vuelta .apertura-centro > .apertura-bajar { animation: none; opacity: 1; transform: none; }
 
@@ -293,7 +304,8 @@ th { font-weight: 600; background: var(--crema); }
 .invitacion .boton-relato { align-self: center; }
 
 @media (prefers-reduced-motion: reduce) {
-  .cortina { display: none; }
+  .cortina, .logo-telon { display: none; }
+  .con-apertura .marca .logo { opacity: 1; animation: none; }
   .apertura-centro > *, .relato-leyenda span { animation: none; opacity: 1; transform: none; }
   .apertura-bajar span { animation: none; }
   .apertura-mapa { animation: none; opacity: .55; }
