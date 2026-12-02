@@ -301,8 +301,9 @@ th { font-weight: 600; background: var(--crema); }
   html { scroll-behavior: auto; }
 }
 html { scroll-behavior: smooth; }
-.marca { display: inline-flex; flex-direction: column; line-height: 1.15; }
-.marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; margin-top: 2px; }
+.marca { display: inline-flex; align-items: center; gap: 14px; line-height: 1.15; }
+.marca .logo { display: block; height: 68px; width: auto; }
+.marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; max-width: 22ch; }
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
 .documento { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 64px); padding: 32px var(--margen) 64px; }

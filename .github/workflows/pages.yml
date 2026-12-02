@@ -27,7 +27,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp index.html mapa.html origenes.html acerca.html quiz.html .nojekyll _site/
-          cp -r css js _site/
+          cp -r css js img _site/
           cp -r data/procesado data/geo _site/data/
           cp data/fuentes_web.json _site/data/
           rm -rf _site/data/geo/fuente
