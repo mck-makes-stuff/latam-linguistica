@@ -23,12 +23,12 @@ jobs:
       name: github-pages
       url: ${{ steps.despliegue.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Reunir los archivos del sitio
         run: |
           mkdir -p _site/data
-          cp index.html acerca.html quiz.html .nojekyll _site/
+          cp index.html mapa.html origenes.html acerca.html quiz.html .nojekyll _site/
           cp -r css js _site/
           cp -r data/procesado data/geo _site/data/
           cp data/fuentes_web.json _site/data/
@@ -40,9 +40,9 @@ jobs:
           sed -i -E "s#(data/[a-z_/.]+\.json)\"#\1?v=$V\"#g" _site/js/datos.js
           find _site -type f | sort
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
       - id: despliegue
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
