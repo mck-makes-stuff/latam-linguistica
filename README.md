@@ -1,4 +1,4 @@
-# En otras palabras
+# ¿Cómo se dice…?
 
 Un mapa de las diferencias léxicas en el mundo hispanohablante.
 
