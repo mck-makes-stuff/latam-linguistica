@@ -24,14 +24,8 @@ const guardarPosicion = () => {
   pendiente = true;
   setTimeout(() => { pendiente = false; recordar({ y: scrollY }); }, 200);
 };
-// Un enlace compartido a un concepto o palabra va directo al explorador
-const enlaceDirecto = !deVuelta && /concepto=|palabra=/.test(location.hash);
-if (deVuelta && !enlaceDirecto) scrollTo({ top: guardado?.y || 0, behavior: "instant" });
-else if (!enlaceDirecto) scrollTo(0, 0);
-else {
-  document.body.classList.add("sin-apertura");
-  requestAnimationFrame(() => document.getElementById("explorar").scrollIntoView());
-}
+if (deVuelta) scrollTo({ top: guardado?.y || 0, behavior: "instant" });
+else scrollTo(0, 0);
 
 // --- Apertura: la palabra cambia de país en país ----------------------------------
 // No depende de los datos: las palabras salen a su hora aunque el mapa tarde en descargarse.
@@ -200,7 +194,7 @@ document.querySelectorAll(".paso").forEach((p) => observador.observe(p));
 recordar({ y: deVuelta ? guardado?.y || 0 : scrollY });
 addEventListener("scroll", guardarPosicion, { passive: true });
 // Con los mapas ya dibujados la página tiene su altura final: se vuelve a la posición guardada
-if (deVuelta && !enlaceDirecto && guardado?.y) {
+if (deVuelta && guardado?.y) {
   await document.fonts.ready;
   requestAnimationFrame(() => requestAnimationFrame(() => scrollTo({ top: guardado.y, behavior: "instant" })));
 }

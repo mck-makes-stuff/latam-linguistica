@@ -64,8 +64,8 @@ a:hover { text-decoration-color: var(--tinta); }
   padding: 14px var(--margen); background: var(--blanco); border-bottom: 1px solid var(--linea);
 }
 .marca { font: 800 1.02rem var(--fuente-titulo); font-stretch: 118%; color: var(--tinta); text-decoration: none; letter-spacing: -.01em; }
-.encabezado nav a { margin-left: 1.25rem; text-decoration: none; font-weight: 400; font-size: .98rem; }
-.encabezado nav a:first-child { margin-left: 0; }
+.encabezado nav { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
+.encabezado nav a { text-decoration: none; font-weight: 400; font-size: .98rem; }
 .encabezado nav a[aria-current="page"] { color: var(--tinta); }
 
 /* --- Introducción ----------------------------------------------------- */
@@ -106,9 +106,6 @@ a:hover { text-decoration-color: var(--tinta); }
 .concepto-boton[aria-pressed="true"] .barras i.on { background: var(--crema); }
 
 /* --- Selector de vista (Palabras / Origen) ---------------------------- */
-.vistas { display: inline-flex; border: 1px solid var(--linea); border-radius: 3px; padding: 2px; background: var(--crema); }
-.vistas button { font: 500 .85rem var(--fuente-texto); border: 0; background: none; padding: 6px 12px; border-radius: 3px; cursor: pointer; color: var(--tinta-suave); }
-.vistas button[aria-pressed="true"] { background: var(--blanco); color: var(--tinta); box-shadow: 0 1px 2px rgb(58 48 41 / .12); }
 
 /* --- Diseño principal ------------------------------------------------- */
 .diseno { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 24px; padding: 20px var(--margen); }
@@ -207,8 +204,6 @@ th { font-weight: 600; background: var(--crema); }
 .etimologia .grupo { text-transform: none; letter-spacing: 0; font-weight: 500; }
 .encabezado nav a { color: var(--tinta-suave); }
 .encabezado nav a[aria-current="page"] { color: var(--tinta); font-weight: 600; }
-.vistas { border-radius: 4px; }
-.vistas button { border-radius: 3px; }
 .biblio { padding-left: 0; list-style: none; }
 .biblio li { padding-left: 2em; text-indent: -2em; margin: 0 0 .7em; font-size: .92rem; line-height: 1.5; overflow-wrap: anywhere; }
 .biblio-grupo { margin-top: 1.6rem; font-size: 1rem; }
@@ -248,7 +243,6 @@ th { font-weight: 600; background: var(--crema); }
 .apertura-bajar span { display: inline-block; animation: latir 1.6s ease-in-out infinite; }
 @keyframes aparecer { to { opacity: 1; transform: none; } }
 @keyframes latir { 50% { transform: translateY(5px); } }
-.sin-apertura .apertura { display: none; }
 /* De vuelta en la portada durante la misma visita: sin cortinas ni entradas animadas */
 .de-vuelta .cortina { display: none; }
 .de-vuelta .apertura-mapa { animation: none; opacity: .55; }
@@ -292,7 +286,7 @@ th { font-weight: 600; background: var(--crema); }
 /* --- Explorador e invitación ------------------------------------------- */
 .titulo-explorar { font-size: clamp(1.7rem, 3.6vw, 2.6rem); letter-spacing: -.025em; margin: 0; }
 .ayuda-explorar { color: var(--tinta-suave); max-width: 60ch; margin: .6rem 0 0; }
-#explorar { padding-top: 56px; scroll-margin-top: 40px; }
+#explorar { padding-top: 32px; }
 .invitacion { text-align: center; padding: 72px var(--margen); border-top: 1px solid var(--linea); margin-top: 32px; }
 .invitacion h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); letter-spacing: -.025em; }
 .invitacion p { color: var(--tinta-suave); }

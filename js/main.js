@@ -1,10 +1,18 @@
 // Punto de entrada: conecta datos, estado, mapa y panel.
 import { cargarTodo, vistaConcepto, colorTono, colorOrigen, grupoDe, normalizar, similitudes, ORIGENES, PAISES } from "./datos.js";
-import { estado, actualizar, suscribir, leerURL, recordar } from "./estado.js";
+import { estado, actualizar, suscribir, leerURL } from "./estado.js";
 import { iniciarMapa, pintar, definirInfo } from "./mapa.js";
 import { esc, configurarPanel, fichaConcepto, fichaVariante, fichaPais, fichaPalabra, tablaConcepto } from "./panel.js";
 
 const PORTADA = "palomitas";
+// Cada pestaña muestra una sola vista: «Mapa» colorea por palabra, «Orígenes» por origen
+const VISTA = document.body.dataset.vista === "origen" ? "origen" : "palabras";
+
+// La altura del encabezado fijo define dónde se pega el mapa
+const encabezado = document.querySelector(".encabezado");
+const medir = () => document.documentElement.style.setProperty("--alto-encabezado", `${encabezado.offsetHeight}px`);
+medir();
+addEventListener("resize", medir);
 
 const { paises, conceptos, lemas, generado, fuentesWeb } = await cargarTodo();
 const nombres = Object.fromEntries(paises.map((f) => [f.properties.iso3, f.properties.nombre]));
@@ -34,13 +42,6 @@ barraConceptos.innerHTML = NIVELES.map((n, i) => {
 barraConceptos.addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-concepto]");
   if (b) actualizar({ modo: "concepto", concepto: b.dataset.concepto, variante: null, pais: null, palabra: null });
-});
-
-// --- Selector de vista ------------------------------------------------------
-const selectorVista = document.getElementById("vistas");
-selectorVista.addEventListener("click", (ev) => {
-  const b = ev.target.closest("[data-vista]");
-  if (b) actualizar({ vista: b.dataset.vista, modo: "concepto", variante: null });
 });
 
 // --- Buscador ------------------------------------------------------------
@@ -75,7 +76,6 @@ function render() {
   const origen = estado.vista === "origen";
   configurarPanel({ vista: estado.vista });
   limpiar.hidden = estado.modo !== "palabra";
-  selectorVista.querySelectorAll("[data-vista]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.vista === estado.vista)));
   barraConceptos.querySelectorAll("[data-concepto]").forEach((b) =>
     b.setAttribute("aria-pressed", String(estado.modo === "concepto" && b.dataset.concepto === estado.concepto)));
 
@@ -130,18 +130,19 @@ function render() {
 
 suscribir(render);
 
-// Lo elegido en el explorador se recuerda durante la visita, para volver igual desde otra página
+// Lo elegido se recuerda durante la visita: al pasar de «Mapa» a «Orígenes» sigue el mismo concepto
 let previo = null;
-try { previo = JSON.parse(sessionStorage.getItem("portada") || "null")?.estado; } catch (e) {}
-suscribir((e) => recordar({ estado: { ...e } }));
+try { previo = JSON.parse(sessionStorage.getItem("explorador") || "null"); } catch (e) {}
+suscribir((e) => { try { sessionStorage.setItem("explorador", JSON.stringify(e)); } catch (err) {} });
 
 function desdeURL() {
-  const u = previo && !/concepto=|palabra=|pais=|vista=/.test(location.hash) ? { ...previo } : leerURL();
+  const u = previo && !/concepto=|palabra=|pais=/.test(location.hash) ? { ...previo } : leerURL();
   previo = null;
+  u.vista = VISTA;
   if (!porId.has(u.concepto)) u.concepto = estado.concepto || (porId.has(PORTADA) ? PORTADA : conceptos[0].id);
   buscador.value = u.palabra || "";
-  // Sin hash (visita normal) no se escribe nada en la URL: la portada empieza por la apertura
-  actualizar(u, { sinURL: !/concepto=|palabra=|pais=|vista=/.test(location.hash) });
+  // Sin hash (visita normal) no se escribe nada en la URL
+  actualizar(u, { sinURL: !/concepto=|palabra=|pais=/.test(location.hash) });
 }
 desdeURL();
 // Enlaces internos o el botón «atrás» cambian el hash sin recargar la página
