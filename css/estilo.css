@@ -88,10 +88,6 @@ a:hover { text-decoration-color: var(--tinta); }
 
 /* --- Selector de conceptos -------------------------------------------- */
 .conceptos { display: grid; gap: 8px; padding: 14px var(--margen) 4px; }
-.nivel { display: grid; grid-template-columns: 170px 1fr; gap: 8px 12px; align-items: start; }
-@media (max-width: 640px) { .nivel { grid-template-columns: 1fr; } }
-.nivel-titulo { font-size: .8rem; color: var(--tinta-suave); padding-top: 8px; line-height: 1.3; white-space: nowrap; }
-.nivel-titulo strong { display: block; color: var(--tinta); font-size: .9rem; }
 .nivel-botones { display: flex; flex-wrap: wrap; gap: 6px; }
 .concepto-boton {
   font: 600 .95rem var(--fuente-texto); color: var(--tinta); cursor: pointer;
@@ -100,10 +96,6 @@ a:hover { text-decoration-color: var(--tinta); }
 }
 .concepto-boton:hover { border-color: var(--tostado); }
 .concepto-boton[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--crema); }
-.concepto-boton .barras { display: inline-flex; gap: 2px; margin-left: 6px; vertical-align: middle; }
-.concepto-boton .barras i { width: 3px; height: 9px; border-radius: 1px; background: var(--arena); }
-.concepto-boton .barras i.on { background: var(--tostado-2); }
-.concepto-boton[aria-pressed="true"] .barras i.on { background: var(--crema); }
 
 /* --- Selector de vista (Palabras / Origen) ---------------------------- */
 
@@ -200,7 +192,7 @@ th { font-weight: 600; background: var(--crema); }
 .pie .tablon a { color: var(--tinta); font-weight: 600; }
 
 /* --- Detalles tipográficos ------------------------------------------- */
-.panel .meta, .nivel-titulo, .leyenda-item small, .accion span, .citas, .fuente, .etimologia .grupo { font-family: var(--fuente-mono); }
+.panel .meta, .leyenda-item small, .accion span, .citas, .fuente, .etimologia .grupo { font-family: var(--fuente-mono); }
 .fuente, .citas { font-size: .86rem; line-height: 1.5; }
 .panel .meta { font-size: .76rem; }
 .etimologia .grupo { text-transform: none; letter-spacing: 0; font-weight: 500; }

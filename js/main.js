@@ -23,22 +23,11 @@ const parecidos = similitudes(vistas);
 configurarPanel({ nombres, generado, fuentesWeb });
 
 // --- Botones de concepto, agrupados por cuánto distinguen a los países ------
-const NIVELES = [
-  { min: 0.5, titulo: "Distinguen mucho", nota: "casi cada país tiene su palabra" },
-  { min: 0.38, titulo: "Distinguen bastante", nota: "bloques regionales" },
-  { min: 0, titulo: "Distinguen poco", nota: "una forma domina" },
-];
-const barras = (d) => `<span class="barras" aria-hidden="true">${[0.25, 0.35, 0.45, 0.55].map((u) => `<i class="${d >= u ? "on" : ""}"></i>`).join("")}</span>`;
+// Una sola fila, de los conceptos que más separan a los países a los que menos (sin rotularlo)
 const barraConceptos = document.getElementById("conceptos");
 const ordenados = conceptos.slice().sort((a, b) => vistas.get(b.id).distincion - vistas.get(a.id).distincion);
-barraConceptos.innerHTML = NIVELES.map((n, i) => {
-  const max = i ? NIVELES[i - 1].min : Infinity;
-  const grupo = ordenados.filter((c) => { const d = vistas.get(c.id).distincion; return d >= n.min && d < max; });
-  if (!grupo.length) return "";
-  return `<div class="nivel"><div class="nivel-titulo"><strong>${n.titulo}</strong>${n.nota}</div>
-    <div class="nivel-botones">${grupo.map((c) => `<button class="concepto-boton" type="button" data-concepto="${c.id}" aria-pressed="false"
-      title="${esc(c.concepto)}: poder distintivo ${Math.round(vistas.get(c.id).distincion * 100)}/100">${esc(c.corto)}${barras(vistas.get(c.id).distincion)}</button>`).join("")}</div></div>`;
-}).join("");
+barraConceptos.innerHTML = `<div class="nivel-botones">${ordenados.map((c) => `<button class="concepto-boton" type="button" data-concepto="${c.id}" aria-pressed="false"
+  title="${esc(c.concepto)}">${esc(c.corto)}</button>`).join("")}</div>`;
 barraConceptos.addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-concepto]");
   if (b) actualizar({ modo: "concepto", concepto: b.dataset.concepto, variante: null, pais: null, palabra: null });

@@ -79,12 +79,10 @@ export function fichaConcepto(concepto, vista) {
     <li><button class="leyenda-item" data-variante="${esc(v.forma)}" title="${esc(v.etimologia?.texto || "")}">${muestra(v)}<strong>${esc(v.forma)}</strong></button>${marcaEquipo(v)}
       <div class="paises">${lista(v.paises, nombres)}</div>
       ${ctx.vista === "origen" ? `<div class="fuente">${esc(v.etimologia?.texto || "Origen sin documentar.")}</div>` : ""}</li>`).join("");
-  const nivel = Math.round(vista.distincion * 100);
   $("panel").innerHTML = `
     <p class="meta">Concepto · ${esc(concepto.campo)}</p>
     <h2>${esc(concepto.concepto)}</h2>
     <p>${esc(concepto.definicion)}</p>
-    <p class="fuente">Poder para distinguir países: <strong>${nivel}/100</strong> · <a href="acerca.html#funciona">cómo se calcula</a></p>
     ${ctx.vista === "origen" ? historia(vista, true) : ""}
     <h3>${vista.variantes.length} palabras registradas</h3>
     <ul>${filas || "<li>Sin datos todavía.</li>"}</ul>
