@@ -1,5 +1,4 @@
-// Encabezado que se recoge al bajar: queda sólo el logo, pequeño y flotante;
-// el menú vuelve al subir. El encabezado es fijo y su altura completa se reserva
+// Encabezado que se va al bajar y vuelve al subir (barra fina con logo pequeño y menú). El encabezado es fijo y su altura completa se reserva
 // arriba (--alto-encabezado), así el contenido no salta al cambiar de estado.
 (() => {
   const raiz = document.documentElement;
