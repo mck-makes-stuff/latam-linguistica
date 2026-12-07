@@ -80,8 +80,13 @@ body { padding-top: var(--alto-encabezado, 99px); }
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 @media (prefers-reduced-motion: reduce) { .encabezado, .encabezado * { transition: none !important; } }
 .marca { font: 800 1.02rem var(--fuente-titulo); font-stretch: 118%; color: var(--tinta); text-decoration: none; letter-spacing: -.01em; }
-.encabezado nav { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
-.encabezado nav a { text-decoration: none; font-weight: 400; font-size: .98rem; }
+/* Enlaces del menú como pastillas con rebote (diseño de Elan). El relleno de cada pastilla
+   sustituye al hueco entre enlaces y el margen negativo lo compensa: el texto queda donde estaba. */
+.encabezado nav { display: flex; flex-wrap: wrap; gap: .3rem 0; margin: -.4rem -.625rem; }
+.encabezado nav a { display: inline-block; padding: .4rem .625rem; border-radius: 10px; text-decoration: none; font-weight: 400; font-size: .98rem;
+  transition: background-color .15s ease, color .15s ease, transform .3s cubic-bezier(.34, 1.56, .64, 1); }
+.encabezado nav a:hover, .encabezado nav a:focus-visible { background: var(--crema-2); color: var(--tinta); transform: translateY(-3px); }
+.encabezado nav a:active { background: var(--arena); transform: translateY(1px) scale(.92); }
 .encabezado nav a[aria-current="page"] { color: var(--tinta); }
 
 /* --- Introducción ----------------------------------------------------- */
@@ -112,9 +117,11 @@ body { padding-top: var(--alto-encabezado, 99px); }
 .concepto-boton {
   font: 600 .95rem var(--fuente-texto); color: var(--tinta); cursor: pointer;
   padding: 7px 14px; border-radius: 3px; border: 1px solid var(--linea); background: var(--blanco);
-  transition: background .15s, border-color .15s;
+  transition: background .15s, border-color .15s, transform .2s cubic-bezier(.34, 1.56, .64, 1);
 }
-.concepto-boton:hover { border-color: var(--tostado); }
+.concepto-boton:hover { border-color: var(--tostado); background: var(--crema); transform: translateY(-2px); }
+.concepto-boton:active { transform: translateY(0) scale(.97); }
+.concepto-boton[aria-pressed="true"]:hover { background: var(--tinta); }
 .concepto-boton[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--crema); }
 
 /* --- Selector de vista (Palabras / Origen) ---------------------------- */
@@ -329,7 +336,7 @@ html { scroll-behavior: smooth; }
   transition: background-color .15s ease, color .15s ease, transform .25s cubic-bezier(.34, 1.56, .64, 1); }
 .indice a:hover, .indice a:focus-visible { color: var(--tinta); background: var(--crema-2); transform: translateX(6px) scale(1.08); }
 .indice a:active { transform: translateX(3px) scale(1.02); }
-@media (prefers-reduced-motion: reduce) { .indice a { transition: none; } .indice a:hover, .indice a:active { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .indice a, .encabezado nav a, .concepto-boton { transition: none; } .indice a:hover, .indice a:active, .encabezado nav a:hover, .encabezado nav a:active, .concepto-boton:hover, .concepto-boton:active { transform: none; } }
 .texto h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.025em; }
 .texto section { padding-top: 12px; scroll-margin-top: calc(var(--alto-fijo) + 16px); }
 .texto h2 { font-size: 1.6rem; margin-top: 2.4rem; letter-spacing: -.015em; }
