@@ -46,7 +46,7 @@ Trabajo hecho en la rama `juego-y-hoja-validada` (publicada desde esa rama mient
 
 ### Encabezado (`js/encabezado.js`, todas las páginas)
 
-- El subtítulo va en una sola línea, en negrita y más grande (1.2rem; en móvil, 0.95rem y en varias líneas).
+- El subtítulo va en una sola línea, más grande y en color tinta (1.2rem, sin negrita; en móvil, 0.95rem y en varias líneas).
 - Al bajar desaparece todo el encabezado; al subir vuelve una barra translúcida con el logo pequeño y el menú; arriba del todo, el encabezado completo.
 - El encabezado es fijo y su altura completa se reserva arriba (`--alto-encabezado`), así el contenido no salta. Lo que queda pegado (mapa, índice) usa `--alto-fijo`, la altura que tapa en cada momento.
 

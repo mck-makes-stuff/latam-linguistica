@@ -227,7 +227,7 @@ En la fase 2 sólo cambian las variables `--dato-*`: el mapa pasará a una palet
 ### 3.3 Tipografía
 
 - **Archivo** (sin serifa, ancha) para los títulos y **Source Sans 3** para la interfaz y el texto. (Al principio se usaron Fraunces e Inter; se cambiaron por un aspecto más moderno, sin serifas.)
-- El subtítulo del sitio va en negrita, junto al logo, en una sola línea.
+- El subtítulo del sitio va junto al logo, en una sola línea, a 1.2rem y en color tinta (sin negrita).
 
 ### 3.4 Composición
 
