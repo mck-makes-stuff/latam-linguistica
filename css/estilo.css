@@ -61,7 +61,7 @@ a:hover { text-decoration-color: var(--tinta); }
 .encabezado {
   position: sticky; top: 0; z-index: 20;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem;
-  padding: 14px var(--margen); background: var(--blanco); border-bottom: 1px solid var(--linea);
+  padding: 14px var(--margen); background: #d6e8f7; border-bottom: 1px solid #b9d3ea;
 }
 .marca { font: 800 1.02rem var(--fuente-titulo); font-stretch: 118%; color: var(--tinta); text-decoration: none; letter-spacing: -.01em; }
 .encabezado nav { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
@@ -304,6 +304,7 @@ html { scroll-behavior: smooth; }
 .marca { display: inline-flex; align-items: center; gap: 14px; line-height: 1.15; }
 .marca .logo { display: block; height: 68px; width: auto; }
 .marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; max-width: 22ch; }
+@media (min-width: 900px) { .marca { flex: 1 1 auto; } .marca .subtitulo { max-width: 70ch; } }
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
 .documento { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 64px); padding: 32px var(--margen) 64px; }
