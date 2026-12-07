@@ -1,10 +1,10 @@
-# Publica el sitio en GitHub Pages en cada push a main.
+# Publica el sitio en GitHub Pages en cada push a la rama juego-y-hoja-validada.
 # Sólo se publican los archivos del sitio (no los datos crudos ni los scripts).
 name: Publicar sitio
 
 on:
   push:
-    branches: [main]
+    branches: [juego-y-hoja-validada]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
       - name: Reunir los archivos del sitio
         run: |
           mkdir -p _site/data
-          cp index.html mapa.html origenes.html acerca.html quiz.html .nojekyll _site/
+          cp index.html mapa.html origenes.html acerca.html quiz.html juego.html .nojekyll _site/
           cp -r css js img _site/
           cp -r data/procesado data/geo _site/data/
           cp data/fuentes_web.json _site/data/

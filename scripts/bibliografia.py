@@ -36,11 +36,16 @@ def main():
 
     entradas = [(clave(o["orden"]), re.sub(r"(https://\S+?)\.?$", lambda m: enlace(m.group(1)) + ".", o["html"])) for o in b["obras"]]
     entradas += [(clave(w["orden"]), f'{w["html"]} Consultado el {consultado}. {enlace(w["url"])}.') for w in b["web"]]
+    for o in json.loads((RAIZ / "data/fuentes_equipo.json").read_text())["fuentes"]:
+        entradas.append((clave(o["orden"]), f'{o["html"]} Consultado en diciembre de 2026. {enlace(o["url"])}.'))
+    # Las entradas del Wikcionario se consultaron al generar los datos (fecha de conceptos.json)
+    generado = json.loads((RAIZ / "data/procesado/conceptos.json").read_text())["generado"]
+    consultado_wikt = fecha(max(generado, b["consultado"]))
     for forma, r in rev.items():
         url = "https://es.wiktionary.org/w/index.php?" + urllib.parse.urlencode({"title": r["titulo"], "oldid": r["revid"]})
         entradas.append((f"wikcionario {clave(forma)}",
                          f'Wikcionario. «{forma}». <i>Wikcionario, el diccionario libre</i>. '
-                         f'Revisión {r["revid"]}, {fecha(r["fecha"])}. Consultado el {consultado}. {enlace(url)}.'))
+                         f'Revisión {r["revid"]}, {fecha(r["fecha"])}. Consultado el {consultado_wikt}. {enlace(url)}.'))
     entradas.sort(key=lambda e: e[0])
 
     html = ('<ol class="biblio">\n'

@@ -688,5 +688,329 @@
   "revid": 5866660,
   "fecha": "2025-11-05T16:10:21Z",
   "falta": false
+ },
+ "alero": {
+  "titulo": "alero",
+  "revid": 6443473,
+  "fecha": "2026-11-09T17:53:47Z",
+  "falta": false
+ },
+ "ancua": {
+  "titulo": "ancua",
+  "revid": 6418191,
+  "fecha": "2026-10-01T19:05:45Z",
+  "falta": false
+ },
+ "bagre": {
+  "titulo": "bagre",
+  "revid": 6447641,
+  "fecha": "2026-11-23T05:39:15Z",
+  "falta": false
+ },
+ "bembé": {
+  "titulo": "bembé",
+  "revid": 6120019,
+  "fecha": "2026-06-28T23:33:04Z",
+  "falta": false
+ },
+ "bicha": {
+  "titulo": "bicha",
+  "revid": 6345648,
+  "fecha": "2026-08-17T18:55:13Z",
+  "falta": false
+ },
+ "billullo": {
+  "titulo": "billullo",
+  "revid": 6346482,
+  "fecha": "2026-08-17T19:21:23Z",
+  "falta": false
+ },
+ "cabro chico": {
+  "titulo": "cabro chico",
+  "revid": 5815874,
+  "fecha": "2025-05-18T18:52:21Z",
+  "falta": false
+ },
+ "cambur": {
+  "titulo": "cambur",
+  "revid": 6383118,
+  "fecha": "2026-09-08T04:28:25Z",
+  "falta": false
+ },
+ "capullo": {
+  "titulo": "capullo",
+  "revid": 6433432,
+  "fecha": "2026-11-06T21:20:34Z",
+  "falta": false
+ },
+ "chango": {
+  "titulo": "chango",
+  "revid": 6448648,
+  "fecha": "2026-11-28T15:48:06Z",
+  "falta": false
+ },
+ "chaval": {
+  "titulo": "chaval",
+  "revid": 5967054,
+  "fecha": "2026-03-14T10:49:26Z",
+  "falta": false
+ },
+ "cheve": {
+  "titulo": "cheve",
+  "revid": 6336052,
+  "fecha": "2026-08-16T23:44:49Z",
+  "falta": false
+ },
+ "chibolo": {
+  "titulo": "chibolo",
+  "revid": 6328313,
+  "fecha": "2026-08-16T20:09:56Z",
+  "falta": false
+ },
+ "chirís": {
+  "titulo": "chirís",
+  "revid": 6323638,
+  "fecha": "2026-08-16T17:19:12Z",
+  "falta": false
+ },
+ "churro": {
+  "titulo": "churro",
+  "revid": 6447712,
+  "fecha": "2026-11-23T05:41:12Z",
+  "falta": false
+ },
+ "crío": {
+  "titulo": "crío",
+  "revid": 5710250,
+  "fecha": "2025-04-25T07:14:12Z",
+  "falta": false
+ },
+ "curro": {
+  "titulo": "curro",
+  "revid": 6447732,
+  "fecha": "2026-11-23T05:41:44Z",
+  "falta": false
+ },
+ "farra": {
+  "titulo": "farra",
+  "revid": 6375305,
+  "fecha": "2026-09-07T18:21:46Z",
+  "falta": false
+ },
+ "festichola": {
+  "titulo": "festichola",
+  "revid": 5748005,
+  "fecha": "2025-04-29T18:50:11Z",
+  "falta": false
+ },
+ "filete": {
+  "titulo": "filete",
+  "revid": 6356635,
+  "fecha": "2026-08-18T01:00:33Z",
+  "falta": false
+ },
+ "flota": {
+  "titulo": "flota",
+  "revid": 6289153,
+  "fecha": "2026-07-31T15:15:08Z",
+  "falta": false
+ },
+ "fulero": {
+  "titulo": "fulero",
+  "revid": 6447412,
+  "fecha": "2026-11-22T17:01:33Z",
+  "falta": false
+ },
+ "gilipollas": {
+  "titulo": "gilipollas",
+  "revid": 6345505,
+  "fecha": "2026-08-17T18:50:29Z",
+  "falta": false
+ },
+ "gomía": {
+  "titulo": "gomía",
+  "revid": 6446786,
+  "fecha": "2026-11-20T02:57:49Z",
+  "falta": false
+ },
+ "guineo": {
+  "titulo": "guineo",
+  "revid": 6383168,
+  "fecha": "2026-09-08T04:29:37Z",
+  "falta": false
+ },
+ "guámbito": {
+  "titulo": "guámbito",
+  "revid": 5745792,
+  "fecha": "2025-04-29T18:07:09Z",
+  "falta": false
+ },
+ "güey": {
+  "titulo": "güey",
+  "revid": 6448866,
+  "fecha": "2026-11-28T23:46:15Z",
+  "falta": false
+ },
+ "lolo": {
+  "titulo": "lolo",
+  "revid": 6445144,
+  "fecha": "2026-11-14T14:47:01Z",
+  "falta": false
+ },
+ "maje": {
+  "titulo": "maje",
+  "revid": 6448876,
+  "fecha": "2026-11-28T23:46:33Z",
+  "falta": false
+ },
+ "maluco": {
+  "titulo": "maluco",
+  "revid": 6449370,
+  "fecha": "2026-12-01T02:44:10Z",
+  "falta": false
+ },
+ "mambo": {
+  "titulo": "mambo",
+  "revid": 6359436,
+  "fecha": "2026-08-18T03:15:04Z",
+  "falta": false
+ },
+ "mango": {
+  "titulo": "mango",
+  "revid": 6447811,
+  "fecha": "2026-11-23T05:43:52Z",
+  "falta": false
+ },
+ "manito": {
+  "titulo": "manito",
+  "revid": 6446909,
+  "fecha": "2026-11-20T14:10:03Z",
+  "falta": false
+ },
+ "mocoso": {
+  "titulo": "mocoso",
+  "revid": 6448207,
+  "fecha": "2026-11-23T19:47:44Z",
+  "falta": false
+ },
+ "morfi": {
+  "titulo": "morfi",
+  "revid": 6447438,
+  "fecha": "2026-11-22T17:02:13Z",
+  "falta": false
+ },
+ "morralla": {
+  "titulo": "morralla",
+  "revid": 6340384,
+  "fecha": "2026-08-17T01:48:50Z",
+  "falta": false
+ },
+ "morro": {
+  "titulo": "morro",
+  "revid": 6375052,
+  "fecha": "2026-09-07T18:15:21Z",
+  "falta": false
+ },
+ "morón": {
+  "titulo": "morón",
+  "revid": 6433260,
+  "fecha": "2026-11-06T05:56:47Z",
+  "falta": false
+ },
+ "nabo": {
+  "titulo": "nabo",
+  "revid": 6447839,
+  "fecha": "2026-11-23T05:44:39Z",
+  "falta": false
+ },
+ "opa": {
+  "titulo": "opa",
+  "revid": 6366242,
+  "fecha": "2026-08-24T22:58:05Z",
+  "falta": false
+ },
+ "paja": {
+  "titulo": "paja",
+  "revid": 6426804,
+  "fecha": "2026-10-18T01:02:00Z",
+  "falta": false
+ },
+ "papo": {
+  "titulo": "papo",
+  "revid": 6375308,
+  "fecha": "2026-09-07T18:21:49Z",
+  "falta": false
+ },
+ "pelas": {
+  "titulo": "pelas",
+  "revid": 6318839,
+  "fecha": "2026-08-16T07:45:01Z",
+  "falta": false
+ },
+ "piola": {
+  "titulo": "piola",
+  "revid": 6447896,
+  "fecha": "2026-11-23T05:46:12Z",
+  "falta": false
+ },
+ "popcorn": {
+  "titulo": "popcorn",
+  "revid": 6314359,
+  "fecha": "2026-08-15T23:39:20Z",
+  "falta": false
+ },
+ "rico": {
+  "titulo": "rico",
+  "revid": 6445335,
+  "fecha": "2026-11-14T19:05:05Z",
+  "falta": false
+ },
+ "ruta": {
+  "titulo": "ruta",
+  "revid": 6449262,
+  "fecha": "2026-12-01T00:25:41Z",
+  "falta": false
+ },
+ "salame": {
+  "titulo": "salame",
+  "revid": 6449905,
+  "fecha": "2026-12-01T19:49:07Z",
+  "falta": false
+ },
+ "tarado": {
+  "titulo": "tarado",
+  "revid": 6339946,
+  "fecha": "2026-08-17T01:38:08Z",
+  "falta": false
+ },
+ "tono": {
+  "titulo": "tono",
+  "revid": 6412725,
+  "fecha": "2026-09-19T22:28:48Z",
+  "falta": false
+ },
+ "tronco": {
+  "titulo": "tronco",
+  "revid": 6449745,
+  "fecha": "2026-12-01T16:35:56Z",
+  "falta": false
+ },
+ "tío": {
+  "titulo": "tío",
+  "revid": 6426967,
+  "fecha": "2026-10-18T03:18:23Z",
+  "falta": false
+ },
+ "yunta": {
+  "titulo": "yunta",
+  "revid": 6358427,
+  "fecha": "2026-08-18T02:49:53Z",
+  "falta": false
+ },
+ "ñaño": {
+  "titulo": "ñaño",
+  "revid": 6337305,
+  "fecha": "2026-08-17T00:16:36Z",
+  "falta": false
  }
 }

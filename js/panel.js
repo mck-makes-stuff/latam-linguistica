@@ -26,7 +26,16 @@ export function citas(v, iso = null) {
     out.push(`«${esc(v.forma)}», en <em>Wikcionario, el diccionario libre</em>${sentido ? `, acepción «${esc(sentido)}»` : ""}; marca regional: ${lista([...new Set(wik.map((e) => e.pais))], ctx.nombres)}. Consultado el ${fecha()}. <a href="${urlWikt(v.forma)}" target="_blank" rel="noopener">es.wiktionary.org/wiki/${esc(v.forma)}</a>`);
   }
   const web = [...new Map(ev.filter((e) => e.url && e.fuente !== "Wikcionario").map((e) => [e.url + e.pais, e])).values()];
-  for (const e of web) {
+  // Obras consultadas por el equipo al validar la palabra (una cita por obra, con sus países)
+  const consultadas = new Map();
+  for (const e of web.filter((e) => e.tipo === "consultada")) {
+    if (!consultadas.has(e.url)) consultadas.set(e.url, { ...e, paises: [] });
+    consultadas.get(e.url).paises.push(e.pais);
+  }
+  for (const e of consultadas.values()) {
+    out.push(`«${esc(v.forma)}», en <em>${esc(e.fuente)}</em>; consultada por el equipo para ${lista(e.paises, ctx.nombres)}. <a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.url.replace(/^https?:\/\//, "").slice(0, 60))}</a>`);
+  }
+  for (const e of web.filter((e) => e.tipo !== "consultada")) {
     out.push(`Lista de ${esc(ctx.nombres[e.pais] || e.pais)} en ${esc(e.fuente)}. Fuente de nivel ${NIVEL[e.tipo] || esc(e.tipo || "web")}. <a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.url.replace(/^https?:\/\//, "").slice(0, 60))}</a>`);
   }
   return out;

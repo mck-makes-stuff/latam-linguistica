@@ -9,7 +9,8 @@ Para cada concepto de data/conceptos_semilla.json y cada variante candidata:
   3. Lee la plantilla {{ámbito|...}} de esas acepciones -> países.
   4. Añade como evidencia secundaria las listas web (data/procesado/lemas_web.json).
   5. Añade los registros del equipo (data/registro_equipo.json): cuentan para el mapa
-     sólo si la palabra aparece en una lista web de ese país, que es la que se cita.
+     sólo si la palabra aparece en una lista web de ese país, que es la que se cita,
+     o si el registro trae las obras que el equipo consultó (data/fuentes_equipo.json).
 
 Estados de cada variante:
   verificado  -> acepción con ámbito en el Wikcionario
@@ -182,8 +183,18 @@ def main():
     # donde aparece la palabra (o su «lema»); los que no aparecen en ninguna se descartan.
     equipo, equipo_ev = {}, {}
     f_equipo = RAIZ / "data/registro_equipo.json"
+    # Los registros de la hoja validada que no están en ninguna lista traen sus propias obras
+    # («fuentes»: URLs de data/fuentes_equipo.json, consultadas por el equipo para ese país).
+    obras = {o["url"]: o for o in json.loads((RAIZ / "data/fuentes_equipo.json").read_text())["fuentes"]}
     for r in (json.loads(f_equipo.read_text())["registros"] if f_equipo.exists() else []):
         listas = [f for f in indice_web.get(norm(r.get("lema", r["forma"])), []) if f["pais"] == r["pais"]]
+        if not listas and r.get("fuentes"):
+            equipo.setdefault(r["concepto"], {}).setdefault(r["forma"], set()).add(r["pais"])
+            for u in r["fuentes"]:
+                equipo_ev.setdefault((r["concepto"], r["forma"]), []).append(
+                    {"pais": r["pais"], "forma": r["forma"], "fuente": obras[u]["nombre"], "url": u,
+                     "tipo": "consultada", "sentido": ""})
+            continue
         if not listas:
             print(f"  aviso: registro sin fuente, descartado: {r['concepto']} / {r['pais']} / {r['forma']}")
             continue

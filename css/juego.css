@@ -1,0 +1,51 @@
+/* --- Juego «¿Dónde se dice?» -------------------------------------------- */
+.tablero .marcador { display: flex; gap: 18px; align-items: baseline; margin: 0 0 1rem; color: var(--tinta-suave); font-size: .9rem; }
+.tablero .marcador strong { color: var(--tinta); font: 700 1.35rem var(--fuente-titulo); font-stretch: 112%; }
+.tablero .racha strong { color: var(--var-1); }
+.tablero h2 { font-size: 1.9rem; margin-bottom: .2rem; }
+.tablero .definicion { color: var(--tinta-suave); margin: 0 0 1.1rem; }
+
+.fichas { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 1rem; min-height: 46px; }
+.ficha {
+  font: 600 1.05rem var(--fuente-texto); color: var(--tinta); background: var(--crema); padding: 10px 16px;
+  border: 1px solid var(--tostado); border-radius: 4px; cursor: grab; touch-action: none; user-select: none;
+  transition: transform .15s, background .2s, opacity .2s;
+}
+.ficha:hover { background: var(--crema-2); }
+.ficha[aria-pressed="true"] { background: var(--tinta); color: var(--crema); border-color: var(--tinta); }
+.ficha.arrastrando { opacity: .35; }
+.ficha.hecha { cursor: default; background: var(--var-2); border-color: var(--var-2); color: var(--blanco); }
+.ficha.resuelta { cursor: default; background: none; color: var(--tinta-suave); border-style: dashed; }
+.ficha.temblor { animation: temblor .35s; }
+@keyframes temblor { 20%, 60% { transform: translateX(-5px); } 40%, 80% { transform: translateX(5px); } }
+
+.fantasma {
+  position: fixed; z-index: 50; pointer-events: none; transform: translate(-50%, -120%);
+  font: 600 1.05rem var(--fuente-texto); padding: 10px 16px; border-radius: 4px;
+  background: var(--tinta); color: var(--crema); box-shadow: 0 6px 18px rgb(58 48 41 / .25);
+}
+.fantasma small { display: block; font-weight: 400; font-size: .78rem; opacity: .8; }
+
+.pais.objetivo { stroke: var(--tinta); stroke-width: 2; }
+.pais.error { fill: var(--var-1) !important; }
+.pais.acierto { fill: var(--var-2) !important; }
+
+.puntos-flotantes {
+  position: fixed; z-index: 60; pointer-events: none; font: 800 1.4rem var(--fuente-titulo); color: var(--var-2);
+  transform: translate(-50%, -50%); animation: subir 1s ease-out forwards;
+  paint-order: stroke; -webkit-text-stroke: 3px var(--blanco);
+}
+.puntos-flotantes.menos { color: var(--var-1); }
+@keyframes subir { to { transform: translate(-50%, -160%); opacity: 0; } }
+
+.resumen { list-style: none; padding: 0; margin: 0 0 1rem; }
+.resumen li { padding: 8px 0; border-bottom: 1px solid var(--crema-2); font-size: .92rem; }
+.resumen li strong { font-size: 1rem; }
+.resumen .paises { color: var(--tinta-suave); display: block; }
+.tablero .boton { font: 600 .95rem var(--fuente-texto); padding: 10px 18px; border-radius: 4px; border: 0; cursor: pointer;
+  background: var(--tostado-2); color: var(--blanco); }
+.tablero .final { font: 800 3rem var(--fuente-titulo); font-stretch: 115%; margin: .2rem 0; }
+.tablero .record { color: var(--tinta-suave); margin: 0 0 1rem; }
+
+
+@media (max-width: 900px) { .tablero { order: -1; position: static; } }
