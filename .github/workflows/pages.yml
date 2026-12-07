@@ -1,10 +1,10 @@
-# Publica el sitio en GitHub Pages en cada push a la rama juego-y-hoja-validada.
+# Publica el sitio en GitHub Pages en cada push a main.
 # Sólo se publican los archivos del sitio (no los datos crudos ni los scripts).
 name: Publicar sitio
 
 on:
   push:
-    branches: [juego-y-hoja-validada]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
