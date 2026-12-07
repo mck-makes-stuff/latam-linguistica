@@ -47,7 +47,7 @@
       <section id="palabras">
         <h2>De dónde salen las palabras</h2>
         <p>Partimos de una idea (por ejemplo, los granos de maíz que revientan al calentarse) y buscamos cómo se dice en cada uno de los diecinueve países hispanohablantes de América y en España. Ninguna forma de hablar se toma como la correcta.</p>
-        <p>La fuente principal es el Wikcionario, que marca muchas palabras con el país donde se usan. También reunimos listas de expresiones de cada país publicadas en internet. El equipo revisó esas listas y anotó las palabras que se repetían. Una palabra sólo aparece en el mapa si alguna de estas fuentes la asocia con ese país, y cada dato del mapa enlaza a su fuente.</p>
+        <p>La fuente principal es el Wikcionario, que marca muchas palabras con el país donde se usan. También reunimos listas de expresiones de cada país publicadas en internet. El equipo revisó esas listas y anotó las palabras que se repetían, y después validó más palabras país por país consultando diccionarios y academias de la lengua. Cada dato del mapa enlaza a su fuente: la entrada del Wikcionario, la lista web del país o las obras que el equipo consultó para ese país.</p>
         <p>El origen de cada palabra (si viene del quechua, del inglés, del italiano…) también sale del Wikcionario. Cuando falta, el equipo escribió una nota que se muestra como provisional.</p>
       </section>
 
@@ -55,8 +55,9 @@
         <h2>Cómo funciona el sitio</h2>
         <ul>
           <li><b>El mapa</b> pinta cada país con la palabra más extendida de las que se usan allí. Los países rayados no tienen ninguna palabra registrada.</li>
-          <li><b>Los grupos de conceptos</b> («distinguen mucho», «poco»…) dependen de cuántas palabras distintas usan los países: cuantas más, más ayuda la palabra a adivinar de dónde es alguien.</li>
+          <li><b>Los grupos de conceptos</b> («distinguen mucho», «poco»…) ordenan los conceptos según cuántas palabras distintas usan los países (cuantas más, más ayuda la palabra a adivinar de dónde es alguien) y los reparten en tres grupos del mismo tamaño.</li>
           <li><b>El cuestionario</b> da puntos a los países que usan las palabras que eliges y quita a los que usan otras. Cada pregunta nueva es la que mejor separa a los países que siguen en juego.</li>
+          <li><b>El juego</b> reparte palabras de un concepto; cada una vale en cualquier país donde se registra.</li>
         </ul>
         <p>Es un sitio estático, hecho con HTML, CSS y JavaScript; los datos se prepararon con Python. El código está en <a href="https://github.com/mck-makes-stuff/latam-linguistica">GitHub</a>. Lo desarrollamos con ayuda de Claude, un asistente de IA de Anthropic; el equipo eligió las fuentes, catalogó las palabras y revisó los resultados.</p>
       </section>
@@ -67,6 +68,7 @@
           <li>Algunos países están mucho mejor documentados que otros en las fuentes, y eso se nota en el mapa.</li>
           <li>Dentro de cada país hay diferencias por región, edad y grupo social que el mapa no muestra.</li>
           <li>Que una palabra esté registrada no dice cuánto se usa.</li>
+          <li>Las palabras que validó el equipo se citan con las obras consultadas para su país, no con la entrada exacta de cada palabra.</li>
         </ul>
       </section>
 

@@ -84,3 +84,28 @@ Generado por `scripts/analizar.py` el 2026-11-18. Niveles: A = lexicografía aca
 | Uruguay | D | 1004 | regla r_jergozo | https://jergozo.com/diccionario-uruguayo |
 | Venezuela | C | 127 | regla r_psicologia | https://psicologiaymente.com/reflexiones/palabras-expresiones-venezolanas |
 | Venezuela | D | 7263 | regla r_jergozo | https://jergozo.com/diccionario-venezolano |
+
+## Obras consultadas por el equipo (hoja validada, diciembre de 2026)
+
+Con estas obras se citan las palabras de `data/equipo/hoja_validada.csv` que no aparecen en ninguna lista web de su país (ver `data/fuentes_equipo.json`). La atribución es **por país**: cada palabra se cita con las obras de su país más el *Diccionario de americanismos* (o el DLE, para España); no se comprobó palabra por palabra.
+
+| Obra | Se cita para | Enlace |
+|---|---|---|
+| Diccionario de americanismos (ASALE) | todos los países de América | https://www.asale.org/damer/ |
+| Diccionario de la lengua española (RAE) | España | https://dle.rae.es/ |
+| Academia Boliviana de la Lengua | Bolivia | https://www.academiadelalengua-bo.org/ |
+| Tesoro lexicográfico del español de Puerto Rico | Puerto Rico | https://tesoro.pr/ |
+| Academia Chilena de la Lengua | Chile | https://academiachilenadelalengua.cl/academia/ |
+| Diccionario de colombianismos (Instituto Caro y Cuervo) | Colombia | https://colombianismos.caroycuervo.gov.co/ |
+| Señal Colombia | Colombia (sólo palomitas) | https://www.senalcolombia.tv/cultura/palomitas-de-maiz-historia-cine-origenes |
+| Academia Costarricense de la Lengua | Costa Rica | https://acl.ac.cr/dicc.php |
+| Árbol Invertido | Cuba | https://www.arbolinvertido.com/utiles/diccionario-de-cubanismos-habla-popular-de-cuba-letras-abc |
+| Diccionario del español dominicano | República Dominicana | https://ded.igalex.org/Consultas/Index |
+| FundéuRAE | República Dominicana | https://www.fundeu.es/blog/diez-dominicanismos-que-quiza-no-conozcas/ |
+| Soy Migrante | Guatemala | https://soymigrante.com/revista/todo-chapin-conoce-estas-palabras-guatemaltecas-cuales-usas/ |
+| Diccionario del español de México (El Colegio de México) | México | https://dem.colmex.mx/ |
+| Ministerio de Educación y Cultura (Uruguay) | Uruguay | https://www.gub.uy/ministerio-educacion-cultura/ |
+| Geolexi (Instituto Cervantes) | sólo bibliografía | https://geolexi.cervantes.es/ |
+| CORPES XXI (RAE) | sólo bibliografía | https://www.rae.es/banco-de-datos/corpes-xxi |
+
+Pendiente de revisar: las páginas de inicio de las academias boliviana y chilena y del ministerio uruguayo, y el artículo de FundéuRAE (diez palabras), son fuentes débiles para palabras concretas.

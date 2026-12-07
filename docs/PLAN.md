@@ -1,6 +1,6 @@
 # Plan del proyecto: *Un concepto, muchas palabras*
 
-Documento de trabajo · noviembre de 2026
+Documento de trabajo · noviembre de 2026 · actualizado el 7 de diciembre de 2026 (ver `CAMBIOS.md`)
 
 ## 0. Decisiones tomadas
 
@@ -90,38 +90,50 @@ Regla para que un dato entre en el mapa: **una acepción con región en una fuen
 
 ```
 latam-linguistica/
-├── index.html                  Mapa principal
-├── acerca.html                 Metodología, fuentes, cita sugerida   (pendiente)
-├── css/estilo.css              Variables de diseño (paleta, tipografía) y componentes
+├── index.html                  Inicio: apertura y relato
+├── mapa.html · origenes.html   Explorador (por palabra · por origen)
+├── quiz.html                   Cuestionario
+├── juego.html                  Juego «¿Dónde se dice?»
+├── acerca.html                 Reflexión y fuentes (bibliografía generada)
+├── css/
+│   ├── estilo.css              Variables de diseño y componentes comunes
+│   └── juego.css               Estilos propios del juego
 ├── js/
-│   ├── main.js                 Arranque: conecta datos, estado, mapa y panel
-│   ├── datos.js                Carga de JSON e índices (país → variantes)
-│   ├── estado.js               Estado único + sincronización con la URL (#concepto=…)
-│   ├── mapa.js                 Proyección, dibujo, recuadro de España, etiquetas
-│   └── panel.js                Fichas: concepto, país, palabra
+│   ├── encabezado.js           Encabezado que se va al bajar (todas las páginas)
+│   ├── main.js                 Explorador: conecta datos, estado, mapa y panel
+│   ├── relato.js               Apertura y relato de la portada
+│   ├── quiz.js · juego.js      Cuestionario y juego
+│   ├── datos.js                Carga de JSON, vista de cada concepto, poder distintivo
+│   ├── estado.js               Estado + sincronización con la URL (#concepto=…)
+│   ├── mapa.js                 Proyección, dibujo, recuadro de España, etiquetas, zoom
+│   └── panel.js                Fichas y citas
 ├── data/
 │   ├── conceptos_semilla.json  ✎ EDITABLE: conceptos, glosas y variantes candidatas
+│   ├── registro_equipo.json    ✎ EDITABLE: palabras catalogadas por el equipo
+│   ├── equipo/hoja_validada.csv ✎ EDITABLE: hoja de palabras validadas (país × concepto)
+│   ├── fuentes_equipo.json     ✎ EDITABLE: obras consultadas por el equipo, por país
 │   ├── fuentes_web.json        ✎ EDITABLE: fuentes web por país y su nivel
+│   ├── etimologias_manual.json ✎ EDITABLE: etimologías escritas a mano (provisionales)
+│   ├── bibliografia.json       ✎ EDITABLE: obras y páginas de la bibliografía
 │   ├── crudo/                  Descargas (las páginas web no se suben a git)
-│   │   ├── categorias/         Wikcionario: palabras por país
-│   │   ├── apendices/          Wikcionario: apéndices de país
-│   │   ├── entradas/           Wikcionario: entradas de cada variante (caché)
-│   │   └── web/                HTML de las fuentes web (.gitignore)
 │   ├── procesado/              ⚙ GENERADO: lo que lee el sitio
 │   │   ├── conceptos.json      Conceptos → variantes → países + evidencia
 │   │   ├── lemas.json          Palabra → países (buscador)
-│   │   └── lemas_web.json      Encabezados extraídos de cada fuente web
+│   │   ├── lemas_web.json      Encabezados extraídos de cada fuente web
+│   │   └── wikcionario_revisiones.json  Revisión citada de cada entrada
 │   └── geo/americas.topo.json  ⚙ GENERADO: geometría
 ├── scripts/
 │   ├── cosechar_wikcionario.py Descarga categorías y apéndices
-│   ├── descargar_web.py        Descarga fuentes web (con paginación)
-│   ├── extraer_web.py          Una regla de extracción por sitio
+│   ├── descargar_web.py · extraer_web.py   Listas web por país
+│   ├── importar_hoja.py        Hoja validada → registro y semilla
 │   ├── procesar.py             Verifica variantes por acepción → conceptos.json
-│   ├── analizar.py             Estadísticas e informe → docs/analisis/
-│   └── preparar_geo.py         Recorta la geometría
+│   ├── revisiones.py           Revisiones del Wikcionario de las entradas citadas
+│   ├── bibliografia.py         Bibliografía Chicago → acerca.html
+│   ├── etimologia.py · metodologia.py · analizar.py · preparar_geo.py
+│   └── formulario_comentarios.gs  Apps Script que recrea el formulario de comentarios
 └── docs/
-    ├── PLAN.md                 Este documento
-    ├── INVESTIGACION.md        Fuentes anotadas y hallazgos
+    ├── PLAN.md · INVESTIGACION.md · FUENTES.md
+    ├── CAMBIOS.md              Registro de cambios
     └── analisis/               Informe y tablas CSV generados
 ```
 
@@ -182,7 +194,8 @@ Campos previstos para las fases siguientes: `frecuencia` (CORPES XXI, por país)
 ### 2.8 Calidad y publicación
 
 - `scripts/validar.py` (pendiente) comprobará que cada variante del mapa tenga evidencia y una URL válida, y que no haya códigos de país desconocidos.
-- **Publicación:** automática en cada push a `main` mediante GitHub Actions. URL: https://mck-makes-stuff.github.io/latam-linguistica/.
+- **Publicación:** automática en cada push a `main` mediante GitHub Actions. URL: https://mck-makes-stuff.github.io/latam-linguistica/. Los cambios grandes se preparan en una rama y se fusionan en `main`; se anotan en `CAMBIOS.md`.
+- **Comentarios del público:** formulario de Google enlazado en el pie de cada página (ver `CAMBIOS.md`).
 - **Para ver el sitio en local:** `python3 -m http.server 8766`.
 - **Accesibilidad:** el SVG lleva título, el panel usa `aria-live` y el contraste de la paleta cumple WCAG AA. En la fase 2, el color no debe ser el único canal: las etiquetas de texto se mantienen.
 
@@ -213,8 +226,8 @@ En la fase 2 sólo cambian las variables `--dato-*`: el mapa pasará a una palet
 
 ### 3.3 Tipografía
 
-- **Fraunces** (serif moderna) para los títulos: tono editorial y académico.
-- **Inter** para la interfaz y el texto: muy legible en tamaños pequeños.
+- **Archivo** (sin serifa, ancha) para los títulos y **Source Sans 3** para la interfaz y el texto. (Al principio se usaron Fraunces e Inter; se cambiaron por un aspecto más moderno, sin serifas.)
+- El subtítulo del sitio va en negrita, junto al logo, en una sola línea.
 
 ### 3.4 Composición
 

@@ -324,8 +324,8 @@ th { font-weight: 600; background: var(--crema); }
 html { scroll-behavior: smooth; }
 .marca { display: inline-flex; align-items: center; gap: 14px; line-height: 1.15; }
 .marca .logo { display: block; height: 68px; width: auto; }
-.marca .subtitulo { font: 400 1.08rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; white-space: nowrap; }
-@media (max-width: 600px) { .marca .subtitulo { white-space: normal; max-width: 24ch; font-size: .9rem; } }
+.marca .subtitulo { font: 700 1.2rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta); letter-spacing: 0; white-space: nowrap; }
+@media (max-width: 600px) { .marca .subtitulo { white-space: normal; max-width: 24ch; font-size: .95rem; } }
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
 .documento { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 64px); padding: 32px var(--margen) 64px; }
