@@ -113,6 +113,7 @@ function mostrarRonda(tiembla = null) {
 }
 
 function mostrarResumen() {
+  limpiarArrastre();
   const ultima = ronda + 1 >= RONDAS;
   tablero.innerHTML = `${marcador()}
     <h2>${esc(actual.concepto.corto)}</h2>
@@ -123,6 +124,7 @@ function mostrarResumen() {
 }
 
 function mostrarFinal() {
+  limpiarArrastre();
   let record = 0;
   try { record = Number(localStorage.getItem("juego-record") || 0); } catch (e) {}
   const nuevo = puntos > record;
@@ -149,10 +151,10 @@ tablero.addEventListener("pointerdown", (ev) => {
   const b = ev.target.closest(".ficha");
   if (!b || b.disabled) return;
   const ficha = actual.fichas[+b.dataset.i];
+  limpiarArrastre();
   arrastre = { ficha, boton: b, x0: ev.clientX, y0: ev.clientY, fantasma: null, sobre: null };
-  b.setPointerCapture(ev.pointerId);
 });
-tablero.addEventListener("pointermove", (ev) => {
+addEventListener("pointermove", (ev) => {
   if (!arrastre) return;
   const { x0, y0 } = arrastre;
   if (!arrastre.fantasma) {
@@ -185,13 +187,20 @@ function soltar(ev, cancelado = false) {
     return;
   }
   fantasma.remove();
-  if (!cancelado && sobre) {
+  if (!cancelado && sobre && ficha.estado === "libre") {
     ultimoPunto = { x: ev.clientX, y: ev.clientY };
     intentar(ficha, sobre.dataset.iso);
   }
 }
-tablero.addEventListener("pointerup", (ev) => soltar(ev));
-tablero.addEventListener("pointercancel", (ev) => soltar(ev, true));
+// En la ventana, no en el panel: si el panel se redibuja durante el arrastre, la ficha no se queda pegada
+addEventListener("pointerup", (ev) => soltar(ev));
+addEventListener("pointercancel", (ev) => soltar(ev, true));
+addEventListener("blur", () => soltar(null, true));
+function limpiarArrastre() {
+  arrastre?.sobre?.classList.remove("objetivo");
+  arrastre = null;
+  document.querySelectorAll(".fantasma").forEach((f) => f.remove());
+}
 // Para el modo «tocar y tocar», guardar dónde se tocó el país
 document.getElementById("mapa").addEventListener("pointerdown", (ev) => { ultimoPunto = { x: ev.clientX, y: ev.clientY }; });
 
