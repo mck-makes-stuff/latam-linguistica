@@ -59,7 +59,7 @@ a:hover { text-decoration-color: var(--tinta); }
 
 /* --- Encabezado ------------------------------------------------------- */
 .encabezado {
-  position: sticky; top: 0; z-index: 20;
+  position: relative; z-index: 20;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem;
   padding: 14px var(--margen); background: var(--blanco); border-bottom: 1px solid var(--linea);
 }
@@ -258,9 +258,9 @@ th { font-weight: 600; background: var(--crema); }
    Relato: mapa fijo a la izquierda, pasos que se descubren al bajar
    ========================================================================== */
 .relato { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr); gap: 0 clamp(20px, 4vw, 48px); padding: 0 var(--margen); }
-.relato-mapa { position: sticky; top: var(--alto-encabezado, 56px); height: calc(100svh - var(--alto-encabezado, 56px)); display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.relato-mapa { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
 .relato-mapa .mapa-contenedor { min-height: 0; }
-.relato-mapa svg { display: block; width: 100%; height: auto; max-height: calc(100svh - var(--alto-encabezado, 56px) - 90px); }
+.relato-mapa svg { display: block; width: 100%; height: auto; max-height: calc(100svh - 90px); }
 .relato-leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; min-height: 2.2rem; font-size: .85rem; }
 .relato-leyenda span { display: inline-flex; align-items: center; gap: 6px; animation: aparecer .4s ease-out forwards; opacity: 0; transform: translateY(4px); }
 .paso { min-height: 95svh; display: flex; flex-direction: column; justify-content: center; max-width: 30rem; opacity: .22; transition: opacity .5s; }
@@ -310,26 +310,26 @@ html { scroll-behavior: smooth; }
 .marca { display: inline-flex; align-items: center; gap: 14px; line-height: 1.15; }
 .marca .logo { display: block; height: 68px; width: auto; }
 .marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; max-width: 22ch; }
-@media (min-width: 900px) { .marca { flex: 1 1 auto; } .marca .subtitulo { font-size: 1.3rem; max-width: 60ch; } }
+@media (min-width: 900px) { .marca { flex: 1 1 auto; } .marca .subtitulo { font-size: .98rem; max-width: 60ch; } }
 /* Pantallas estrechas: título y enlaces en una sola fila */
 @media (max-width: 899px) {
   .encabezado { flex-wrap: nowrap; gap: .5rem 1rem; }
   .marca { flex: 1 1 0; min-width: 0; }
   .marca .logo { height: 52px; }
-  .marca .subtitulo { max-width: none; font-size: .8rem; }
+  .marca .subtitulo { max-width: none; font-size: .85rem; }
   .encabezado nav { flex-wrap: nowrap; flex: 0 0 auto; gap: .1rem; }
   .encabezado nav a { white-space: nowrap; padding: .35rem .5rem; font-size: .85rem; }
 }
 @media (max-width: 600px) {
   .marca .logo { height: 40px; }
-  .marca .subtitulo { font-size: .7rem; }
+  .marca .subtitulo { font-size: .78rem; }
   .encabezado nav { flex-direction: column; align-items: flex-end; gap: 0; }
   .encabezado nav a { padding: .2rem .5rem; font-size: .78rem; }
 }
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
 .documento { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 64px); padding: 32px var(--margen) 64px; }
-.indice { position: sticky; top: calc(var(--alto-encabezado, 70px) + 24px); align-self: start; font-size: .95rem; }
+.indice { position: sticky; top: 24px; align-self: start; font-size: .95rem; }
 .indice ol { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--linea); }
 .indice a { display: block; padding: 5px 8px 5px 14px; border-radius: 0 8px 8px 0; color: var(--tinta-suave); text-decoration: none; transform-origin: left center;
   transition: background-color .15s ease, color .15s ease, transform .25s cubic-bezier(.34, 1.56, .64, 1); }
@@ -337,7 +337,7 @@ html { scroll-behavior: smooth; }
 .indice a:active { transform: translateX(3px) scale(1.02); }
 @media (prefers-reduced-motion: reduce) { .concepto-boton, .indice a { transition: none; } .concepto-boton:hover, .concepto-boton:active, .indice a:hover, .indice a:active { transform: none; } }
 .texto h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.025em; }
-.texto section { padding-top: 12px; scroll-margin-top: calc(var(--alto-encabezado, 70px) + 16px); }
+.texto section { padding-top: 12px; scroll-margin-top: 16px; }
 .texto h2 { font-size: 1.6rem; margin-top: 2.4rem; letter-spacing: -.015em; }
 .texto h3 { font-size: 1.1rem; margin-top: 1.6rem; }
 .texto p, .texto li { line-height: 1.65; }
@@ -355,7 +355,7 @@ table.datos th { background: var(--crema-2); font-weight: 600; }
   .indice ol { columns: 2; border-left: 0; }
 }
 /* El mapa del explorador no se estira con el panel y queda a la vista al recorrerlo */
-.mapa-tarjeta { align-self: start; position: sticky; top: calc(var(--alto-encabezado, 70px) + 12px); }
+.mapa-tarjeta { align-self: start; position: sticky; top: 12px; }
 @media (max-width: 900px) { .mapa-tarjeta { position: static; } }
 /* --- Zoom del mapa del explorador ------------------------------------- */
 svg.con-zoom .lienzo .pais { vector-effect: non-scaling-stroke; }
