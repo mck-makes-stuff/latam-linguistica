@@ -311,6 +311,21 @@ html { scroll-behavior: smooth; }
 .marca .logo { display: block; height: 68px; width: auto; }
 .marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; max-width: 22ch; }
 @media (min-width: 900px) { .marca { flex: 1 1 auto; } .marca .subtitulo { font-size: 1.3rem; max-width: 60ch; } }
+/* Pantallas estrechas: título y enlaces en una sola fila */
+@media (max-width: 899px) {
+  .encabezado { flex-wrap: nowrap; gap: .5rem 1rem; }
+  .marca { flex: 1 1 0; min-width: 0; }
+  .marca .logo { height: 52px; }
+  .marca .subtitulo { max-width: none; font-size: .8rem; }
+  .encabezado nav { flex-wrap: nowrap; flex: 0 0 auto; gap: .1rem; }
+  .encabezado nav a { white-space: nowrap; padding: .35rem .5rem; font-size: .85rem; }
+}
+@media (max-width: 600px) {
+  .marca .logo { height: 40px; }
+  .marca .subtitulo { font-size: .7rem; }
+  .encabezado nav { flex-direction: column; align-items: flex-end; gap: 0; }
+  .encabezado nav a { padding: .2rem .5rem; font-size: .78rem; }
+}
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
 .documento { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 64px); padding: 32px var(--margen) 64px; }
