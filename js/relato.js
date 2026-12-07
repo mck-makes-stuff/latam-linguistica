@@ -6,12 +6,6 @@ import { recordar } from "./estado.js";
 
 const reducido = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-// La altura del encabezado fijo define dónde se pega el mapa del relato
-const encabezado = document.querySelector(".encabezado");
-const medir = () => document.documentElement.style.setProperty("--alto-encabezado", `${encabezado.offsetHeight}px`);
-medir();
-addEventListener("resize", medir);
-
 // La primera visita empieza por la apertura (el navegador no debe restaurar el desplazamiento).
 // Si la persona ya estuvo en la portada en esta pestaña, vuelve a donde estaba, sin la animación.
 history.scrollRestoration = "manual";

@@ -58,11 +58,30 @@ a:hover { text-decoration-color: var(--tinta); }
 .visualmente-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* --- Encabezado ------------------------------------------------------- */
+/* Fijo arriba; su altura completa se reserva en el cuerpo (js/encabezado.js la mide).
+   --alto-fijo es lo que tapa en cada momento: lo usan los elementos que se quedan pegados. */
+:root { --alto-fijo: var(--alto-encabezado, 99px); --alto-compacto: 64px; }
+:root:has(.encabezado.compacto) { --alto-fijo: var(--alto-compacto); }
+body { padding-top: var(--alto-encabezado, 99px); }
 .encabezado {
-  position: sticky; top: 0; z-index: 20;
+  position: fixed; top: 0; left: 0; right: 0; z-index: 20;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 2rem;
   padding: 14px var(--margen); background: var(--blanco); border-bottom: 1px solid var(--linea);
+  transition: padding .3s ease, background-color .3s ease, border-color .3s ease;
 }
+.encabezado nav { transition: opacity .25s ease, visibility .25s; }
+.encabezado .logo { transition: height .3s ease; }
+/* Al bajar: sólo el logo, pequeño, flotando sobre el contenido */
+.encabezado.compacto { padding-top: 10px; padding-bottom: 10px; background-color: transparent; border-color: transparent; pointer-events: none; }
+.encabezado.compacto .marca { pointer-events: auto; }
+.encabezado.compacto .logo { height: 44px; }
+.encabezado.compacto nav { opacity: 0; visibility: hidden; }
+.encabezado.compacto .subtitulo { display: none; }
+/* Al subir: vuelve la barra con el menú; el logo sigue pequeño */
+.encabezado.compacto.menu { background-color: rgb(255 255 255 / .92); border-color: var(--linea); pointer-events: auto;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.encabezado.compacto.menu nav { opacity: 1; visibility: visible; }
+@media (prefers-reduced-motion: reduce) { .encabezado, .encabezado * { transition: none !important; } }
 .marca { font: 800 1.02rem var(--fuente-titulo); font-stretch: 118%; color: var(--tinta); text-decoration: none; letter-spacing: -.01em; }
 .encabezado nav { display: flex; flex-wrap: wrap; gap: .3rem 1.25rem; }
 .encabezado nav a { text-decoration: none; font-weight: 400; font-size: .98rem; }
@@ -250,7 +269,7 @@ th { font-weight: 600; background: var(--crema); }
    Relato: mapa fijo a la izquierda, pasos que se descubren al bajar
    ========================================================================== */
 .relato { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(260px, .7fr); gap: 0 clamp(20px, 4vw, 48px); padding: 0 var(--margen); }
-.relato-mapa { position: sticky; top: var(--alto-encabezado, 56px); height: calc(100svh - var(--alto-encabezado, 56px)); display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+.relato-mapa { position: sticky; top: var(--alto-fijo); height: calc(100svh - var(--alto-encabezado, 56px)); display: flex; flex-direction: column; justify-content: center; gap: 8px; }
 .relato-mapa .mapa-contenedor { min-height: 0; }
 .relato-mapa svg { display: block; width: 100%; height: auto; max-height: calc(100svh - var(--alto-encabezado, 56px) - 90px); }
 .relato-leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; min-height: 2.2rem; font-size: .85rem; }
@@ -301,16 +320,17 @@ th { font-weight: 600; background: var(--crema); }
 html { scroll-behavior: smooth; }
 .marca { display: inline-flex; align-items: center; gap: 14px; line-height: 1.15; }
 .marca .logo { display: block; height: 68px; width: auto; }
-.marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; max-width: 22ch; }
+.marca .subtitulo { font: 400 .85rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta-suave); letter-spacing: 0; white-space: nowrap; }
+@media (max-width: 600px) { .marca .subtitulo { white-space: normal; max-width: 22ch; } }
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
 .documento { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 64px); padding: 32px var(--margen) 64px; }
-.indice { position: sticky; top: calc(var(--alto-encabezado, 70px) + 24px); align-self: start; font-size: .95rem; }
+.indice { position: sticky; top: calc(var(--alto-fijo) + 24px); align-self: start; font-size: .95rem; }
 .indice ol { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--linea); }
 .indice a { display: block; padding: 5px 0 5px 14px; color: var(--tinta-suave); text-decoration: none; }
 .indice a:hover { color: var(--tinta); }
 .texto h1 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.025em; }
-.texto section { padding-top: 12px; scroll-margin-top: calc(var(--alto-encabezado, 70px) + 16px); }
+.texto section { padding-top: 12px; scroll-margin-top: calc(var(--alto-fijo) + 16px); }
 .texto h2 { font-size: 1.6rem; margin-top: 2.4rem; letter-spacing: -.015em; }
 .texto h3 { font-size: 1.1rem; margin-top: 1.6rem; }
 .texto p, .texto li { line-height: 1.65; }
@@ -328,7 +348,7 @@ table.datos th { background: var(--crema-2); font-weight: 600; }
   .indice ol { columns: 2; border-left: 0; }
 }
 /* El mapa del explorador no se estira con el panel y queda a la vista al recorrerlo */
-.mapa-tarjeta { align-self: start; position: sticky; top: calc(var(--alto-encabezado, 70px) + 12px); }
+.mapa-tarjeta { align-self: start; position: sticky; top: calc(var(--alto-fijo) + 12px); transition: top .3s ease; }
 @media (max-width: 900px) { .mapa-tarjeta { position: static; } }
 /* --- Zoom del mapa del explorador ------------------------------------- */
 svg.con-zoom .lienzo .pais { vector-effect: non-scaling-stroke; }

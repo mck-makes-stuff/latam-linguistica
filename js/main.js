@@ -8,12 +8,6 @@ const PORTADA = "palomitas";
 // Cada pestaña muestra una sola vista: «Mapa» colorea por palabra, «Orígenes» por origen
 const VISTA = document.body.dataset.vista === "origen" ? "origen" : "palabras";
 
-// La altura del encabezado fijo define dónde se pega el mapa
-const encabezado = document.querySelector(".encabezado");
-const medir = () => document.documentElement.style.setProperty("--alto-encabezado", `${encabezado.offsetHeight}px`);
-medir();
-addEventListener("resize", medir);
-
 const { paises, conceptos, lemas, generado, fuentesWeb } = await cargarTodo();
 const nombres = Object.fromEntries(paises.map((f) => [f.properties.iso3, f.properties.nombre]));
 const porId = new Map(conceptos.map((c) => [c.id, c]));
