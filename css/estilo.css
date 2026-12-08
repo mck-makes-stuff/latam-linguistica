@@ -325,6 +325,9 @@ html { scroll-behavior: smooth; }
 .marca { display: inline-flex; align-items: center; gap: 14px; line-height: 1.15; }
 .marca .logo { display: block; height: 68px; width: auto; }
 .marca .subtitulo { font: 400 1.2rem var(--fuente-texto); font-stretch: 100%; color: var(--tinta); letter-spacing: 0; white-space: nowrap; }
+/* Si el título en una línea y el menú no caben juntos, el título se parte en dos líneas
+   parejas y el menú sigue en la misma fila */
+@media (max-width: 1260px) { .marca .subtitulo { white-space: normal; max-width: 15em; text-wrap: balance; } }
 @media (max-width: 600px) { .marca .subtitulo { white-space: normal; max-width: 24ch; font-size: .95rem; } }
 
 /* --- Documento de metodología: índice fijo + texto a todo el ancho ----- */
