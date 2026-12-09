@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-09",
  "nota": "Generado por scripts/procesar.py. No editar a mano: editar data/conceptos_semilla.json.",
  "conceptos": [
   {
@@ -5155,7 +5155,7 @@
     {
      "forma": "pana",
      "etimologia": {
-      "texto": "De origen incierto. Quizás del inglés partner, \"socio\", término popularmente usado entre quienes se reunían a apostar a las carreras de caballos para luego repartirse el dinero de las ganancias o simplemente gastarlo en comida y bebida; o de la afición en la urbe de Caracas de los jóvenes a…",
+      "texto": "Origen incierto. Quizás del inglés partner, \"socio\", término popularmente usado entre quienes se reunían a apostar a las carreras de caballos para luego repartirse el dinero de las ganancias o simplemente gastarlo en comida y bebida; o de la afición en la urbe de Caracas de los jóvenes a reunirse y…",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -5512,7 +5512,7 @@
     {
      "forma": "chero",
      "etimologia": {
-      "texto": "De origen incierto.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -16864,7 +16864,7 @@
     {
      "forma": "morón",
      "etimologia": {
-      "texto": "Del inglés moron («idiota»), acuñado en 1910 a partir del griego antiguo μωρός («lerdo»)..",
+      "texto": "Del inglés moron («idiota»), acuñado en 1910 a partir del griego antiguo μωρός («lerdo»).",
       "codigo": "en",
       "grupo": "ingles",
       "lengua": "inglés",
@@ -18878,7 +18878,7 @@
     {
      "forma": "capullo",
      "etimologia": {
-      "texto": "De origen incierto.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -19032,7 +19032,7 @@
     {
      "forma": "lerdo",
      "etimologia": {
-      "texto": "De origen incierto.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -20330,7 +20330,7 @@
     {
      "forma": "guita",
      "etimologia": {
-      "texto": "De origen incierto.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -21625,7 +21625,7 @@
     {
      "forma": "chirola",
      "etimologia": {
-      "texto": "De origen incierto.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -24186,7 +24186,7 @@
     {
      "forma": "parranda",
      "etimologia": {
-      "texto": "De origen incierto. :.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -29492,7 +29492,7 @@
     {
      "forma": "cotufa",
      "etimologia": {
-      "texto": "De origen incierto.",
+      "texto": "Origen incierto.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -30805,7 +30805,7 @@
     {
      "forma": "guagua",
      "etimologia": {
-      "texto": "De origen incierto. Algunos sugieren que se trata de una onomatopeya del claxón, mientras que otros la derivan del inglés wagon.",
+      "texto": "Origen incierto. Algunos sugieren que se trata de una onomatopeya del claxón, mientras que otros la derivan del inglés wagon.",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",
@@ -32824,7 +32824,7 @@
     {
      "forma": "chamba",
      "etimologia": {
-      "texto": "De origen incierto. La tardía aparición de la voz, no antes del siglo 19 y la carencia de cognados en idiomas afines hace muy difícil dilucidar el origen. Según Calandrelli, viene del español antiguo cambia, literalmente significaría \"cambio favorable\". Una creencia popular la deriva del inglés…",
+      "texto": "Origen incierto. La tardía aparición de la voz, no antes del siglo 19 y la carencia de cognados en idiomas afines hace muy difícil dilucidar el origen. Según Calandrelli, viene del español antiguo cambia, literalmente significaría \"cambio favorable\". Una creencia popular la deriva del inglés…",
       "codigo": "incierta",
       "grupo": "incierto",
       "lengua": "",

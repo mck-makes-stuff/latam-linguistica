@@ -58,7 +58,7 @@ def _frase(pos, nom):
     c, resto = pos[0], pos[1:]
     glosa = nom.get("glosa") or (resto[1] if len(resto) > 1 and c in LENGUAS else "")
     if c in ("incierta",):
-        return "De origen incierto"
+        return "Origen incierto"
     if c in ("onomatopeya", "ONOM"):
         return "Voz onomatopéyica"
     if c in ("acort", "acortamiento", "ACORT", "aféresis", "apócope") and resto:
@@ -110,7 +110,7 @@ def leer(linea):
         return None
     codigo = pos[0] if pos else ""
     principal = _frase(pos, nom)
-    resto = _limpiar(m.group(2)).lstrip(".,; ")
+    resto = _limpiar(m.group(2)).strip(".,;: ")
     if principal and resto:
         # «Del latín carnalis» + «de caro» -> una sola frase si el resto continúa en minúscula
         texto = f"{principal}, {resto}" if resto[0].islower() else f"{principal}. {resto}"
