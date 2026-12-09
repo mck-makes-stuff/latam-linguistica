@@ -78,7 +78,7 @@ function historia(vista, abierta) {
 export function fichaConcepto(concepto, vista) {
   const { nombres } = ctx;
   const filas = vista.variantes.map((v) => `
-    <li><button class="leyenda-item" data-variante="${esc(v.forma)}" title="${esc(v.etimologia?.texto || "")}">${muestra(v)}<strong>${esc(v.forma)}</strong></button>${marcaEquipo(v)}
+    <li><button class="leyenda-item" data-variante="${esc(v.forma)}" title="${esc(v.etimologia?.texto || "")}">${muestra(v)}<strong>${esc(v.forma)}</strong></button>
       <div class="paises">${lista(v.paises, nombres)}</div>
       ${ctx.vista === "origen" ? `<div class="fuente">${esc(v.etimologia?.texto || "Origen sin documentar.")}</div>` : ""}</li>`).join("");
   const nivel = Math.round(vista.distincion * 100);
@@ -95,10 +95,6 @@ export function fichaConcepto(concepto, vista) {
     ${ctx.vista === "origen" ? "" : historia(vista, false)}`;
 }
 
-const marcaEquipo = (v) => {
-  const n = (v.paises_equipo || []).length;
-  return n ? ` <small class="fuente">(${n === v.paises.length ? "registro del equipo" : "en parte, registro del equipo"})</small>` : "";
-};
 
 export function fichaVariante(concepto, v) {
   const { nombres } = ctx;
