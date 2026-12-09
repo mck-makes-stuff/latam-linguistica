@@ -2,9 +2,10 @@
 
 Cambios importantes del sitio, del más reciente al más antiguo. El detalle de cada uno está en el historial de git (`git log`).
 
-## 9 de diciembre de 2026 · Reflexiones del equipo
+## 9 de diciembre de 2026 · Reflexiones del equipo y partida guardada
 
 - La sección «Reflexión» de `acerca.html` ya no es un marcador: tiene las reflexiones de Christian, Natalia, Elan y Gail, cada una con su nombre como subtítulo. El texto es el de cada persona, sin corregir.
+- Juego: la partida se guarda en el navegador (`localStorage`, clave `juego-partida`) después de cada jugada. Cambiar de pestaña o volver otro día no la borra; sólo se empieza de cero con el botón «Reiniciar» (junto al marcador) o con «Jugar otra vez» al final. Si los datos cambian y la partida guardada ya no encaja, empieza una nueva.
 
 ## 7 de diciembre de 2026 · Juego, palabras validadas por el equipo y encabezado nuevo
 

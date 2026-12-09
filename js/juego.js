@@ -22,9 +22,43 @@ const jugables = conceptos.map((c) => ({
 const azar = (arr) => arr.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 
 // --- Estado ---------------------------------------------------------------------
-let ronda, puntos, racha, aciertosLimpios, mazo, actual, seleccionada;
+// La partida se guarda en el navegador: sólo se pierde con «Reiniciar» o «Jugar otra vez».
+let ronda, puntos, racha, aciertosLimpios, mazo, actual, seleccionada, pantalla, fin;
+const CLAVE = "juego-partida";
+function guardar() {
+  try {
+    localStorage.setItem(CLAVE, JSON.stringify({
+      ronda, puntos, racha, aciertosLimpios, pantalla, fin,
+      mazo: mazo.map((j) => j.concepto.id),
+      concepto: actual.concepto.id,
+      fichas: actual.fichas.map((f) => ({ forma: f.v.forma, fallos: f.fallos, pais: f.pais, estado: f.estado })),
+    }));
+  } catch (e) {}
+}
+// Devuelve false si no hay partida guardada o si ya no encaja con los datos
+function recuperar() {
+  let g;
+  try { g = JSON.parse(localStorage.getItem(CLAVE)); } catch (e) { return false; }
+  if (!g) return false;
+  const porId = new Map(jugables.map((j) => [j.concepto.id, j]));
+  const m = g.mazo?.map((id) => porId.get(id));
+  const j = porId.get(g.concepto);
+  if (!m || m.length !== RONDAS || m.includes(undefined) || !j) return false;
+  const fichas = g.fichas.map((f) => {
+    const v = j.palabras.find((p) => p.forma === f.forma);
+    return v && { v, fallos: f.fallos, pais: f.pais, estado: f.estado };
+  });
+  if (fichas.includes(undefined)) return false;
+  ({ ronda, puntos, racha, aciertosLimpios, fin } = g);
+  mazo = m; actual = { concepto: j.concepto, fichas }; seleccionada = null;
+  pintarMapa();
+  if (g.pantalla === "final") mostrarFinal();
+  else if (g.pantalla === "resumen" || fichas.every((f) => f.estado !== "libre")) mostrarResumen();
+  else mostrarRonda();
+  return true;
+}
 function nuevaPartida() {
-  ronda = 0; puntos = 0; racha = 0; aciertosLimpios = 0;
+  ronda = 0; puntos = 0; racha = 0; aciertosLimpios = 0; fin = null;
   mazo = azar(jugables).slice(0, RONDAS);
   siguienteRonda();
 }
@@ -101,9 +135,11 @@ function intentar(ficha, iso) {
 // --- Panel ----------------------------------------------------------------------
 const tablero = document.getElementById("tablero");
 const marcador = () => `<p class="marcador"><span>Ronda <strong>${Math.min(ronda + 1, RONDAS)}</strong>/${RONDAS}</span>
-  <span>Puntos <strong>${puntos}</strong></span>${racha > 1 ? `<span class="racha">Racha <strong>×${racha}</strong></span>` : ""}</p>`;
+  <span>Puntos <strong>${puntos}</strong></span>${racha > 1 ? `<span class="racha">Racha <strong>×${racha}</strong></span>` : ""}
+  <button type="button" class="reiniciar" id="reiniciar">Reiniciar</button></p>`;
 
 function mostrarRonda(tiembla = null) {
+  pantalla = "ronda"; guardar();
   const c = actual.concepto;
   tablero.innerHTML = `${marcador()}
     <h2>${esc(c.corto)}</h2>
@@ -114,6 +150,7 @@ function mostrarRonda(tiembla = null) {
 
 function mostrarResumen() {
   limpiarArrastre();
+  pantalla = "resumen"; guardar();
   const ultima = ronda + 1 >= RONDAS;
   tablero.innerHTML = `${marcador()}
     <h2>${esc(actual.concepto.corto)}</h2>
@@ -125,10 +162,15 @@ function mostrarResumen() {
 
 function mostrarFinal() {
   limpiarArrastre();
-  let record = 0;
-  try { record = Number(localStorage.getItem("juego-record") || 0); } catch (e) {}
-  const nuevo = puntos > record;
-  if (nuevo) try { localStorage.setItem("juego-record", String(puntos)); } catch (e) {}
+  // El récord se compara una sola vez, al acabar; al volver a la página se muestra lo mismo
+  if (!fin) {
+    let record = 0;
+    try { record = Number(localStorage.getItem("juego-record") || 0); } catch (e) {}
+    fin = { record, nuevo: puntos > record };
+    if (fin.nuevo) try { localStorage.setItem("juego-record", String(puntos)); } catch (e) {}
+  }
+  const { record, nuevo } = fin;
+  pantalla = "final"; guardar();
   const total = RONDAS * FICHAS;
   tablero.innerHTML = `<h2>${nuevo && record ? "¡Nuevo récord!" : "Puntuación"}</h2>
     <p class="final">${puntos}</p>
@@ -141,7 +183,7 @@ tablero.addEventListener("click", (ev) => {
   if (!b) return;
   if (b.id === "seguir") { ronda += 1; siguienteRonda(); }
   else if (b.id === "final") { ronda += 1; mostrarFinal(); }
-  else if (b.id === "otra") nuevaPartida();
+  else if (b.id === "otra" || b.id === "reiniciar") nuevaPartida();
 });
 
 // --- Arrastrar (ratón y pantallas táctiles) o tocar ficha y después país -------
@@ -204,4 +246,4 @@ function limpiarArrastre() {
 // Para el modo «tocar y tocar», guardar dónde se tocó el país
 document.getElementById("mapa").addEventListener("pointerdown", (ev) => { ultimoPunto = { x: ev.clientX, y: ev.clientY }; });
 
-nuevaPartida();
+if (!recuperar()) nuevaPartida();

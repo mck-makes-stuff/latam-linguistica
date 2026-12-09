@@ -2,6 +2,9 @@
 .tablero .marcador { display: flex; gap: 18px; align-items: baseline; margin: 0 0 1rem; color: var(--tinta-suave); font-size: .9rem; }
 .tablero .marcador strong { color: var(--tinta); font: 700 1.35rem var(--fuente-titulo); font-stretch: 112%; }
 .tablero .racha strong { color: var(--var-1); }
+.tablero .reiniciar { margin-left: auto; align-self: center; font: 600 .85rem var(--fuente-texto); color: var(--tinta-suave);
+  background: none; border: 1px solid var(--tostado); border-radius: 4px; padding: 5px 12px; cursor: pointer; }
+.tablero .reiniciar:hover { background: var(--crema-2); color: var(--tinta); }
 .tablero h2 { font-size: 1.9rem; margin-bottom: .2rem; }
 .tablero .definicion { color: var(--tinta-suave); margin: 0 0 1.1rem; }
 
