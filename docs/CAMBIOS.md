@@ -10,6 +10,7 @@ Cambios importantes del sitio, del más reciente al más antiguo. El detalle de 
 - Orígenes: 59 palabras «sin documentar» que son derivados, compuestos, acortamientos o vesre (*canchita*, *pajita*, *fiestón*, *huevón*, *gomía*…) tienen ahora su formación, tomada de la sección *Etymology* del Wiktionary en inglés y citada con la revisión exacta (`data/etimologias_manual.json`, `fuente: "Wiktionary"`; también en la bibliografía). Sólo se añadieron las que tienen fuente; el DLE no se pudo consultar (bloquea las consultas automáticas). Quedan 240 palabras sin documentar.
 - Panel del concepto: se quitó el enlace «cómo se calcula», que llevaba a una sección que ya no explica el cálculo.
 - Ya no se escribe «registro del equipo» en el sitio: se quitó la etiqueta junto a las palabras de la leyenda y los pies de página dicen «palabras que el equipo reunió de listas web, diccionarios y academias».
+- Buscador (Mapa y Orígenes): ahora encuentra también las palabras del mapa, incluidas las que reunió el equipo (antes sólo buscaba en el Wikcionario y decía que *canchita* no figuraba). El panel lista, bajo «En el mapa», cada concepto donde aparece la palabra con sus países, y un botón abre ese concepto con la palabra elegida. El mapa pinta los países de las dos fuentes.
 
 ## 7 de diciembre de 2026 · Juego, palabras validadas por el equipo y encabezado nuevo
 

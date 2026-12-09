@@ -130,13 +130,17 @@ export function fichaPais(iso, vista, concepto, parecidos) {
       <p class="fuente">La cercanía geográfica, las rutas comerciales y la historia compartida (virreinatos, migraciones, medios) hacen que los vecinos se parezcan.</p>` : ""}`;
 }
 
-export function fichaPalabra(palabra, paises) {
+export function fichaPalabra(palabra, paises, enMapa = []) {
   const { nombres } = ctx;
-  $("panel").innerHTML = paises?.length
-    ? `<p class="meta">Búsqueda</p><h2>${esc(palabra)}</h2>
+  const mapa = enMapa.length ? `<h3>En el mapa</h3>
+       <ul>${enMapa.map(({ concepto, v }) => `<li><button class="leyenda-item" type="button" data-ir-concepto="${esc(concepto.id)}" data-ir-variante="${esc(v.forma)}"><strong>${esc(concepto.concepto)}</strong></button>
+         <div class="fuente">${lista(v.paises, nombres)}</div></li>`).join("")}</ul>` : "";
+  const wikt = paises?.length ? `${enMapa.length ? "<h3>En el Wikcionario</h3>" : ""}
        <p>El Wikcionario la marca como propia de: <strong>${lista(paises, nombres)}</strong>.</p>
        <p class="fuente">Atención: puede tener significados distintos en cada país.</p>
-       <p class="fuente">Fuente: «${esc(palabra)}», en <em>Wikcionario</em>. Consultado el ${fecha()}. <a href="${urlWikt(palabra)}" target="_blank" rel="noopener">Ver la entrada</a></p>`
+       <p class="fuente">Fuente: «${esc(palabra)}», en <em>Wikcionario</em>. Consultado el ${fecha()}. <a href="${urlWikt(palabra)}" target="_blank" rel="noopener">Ver la entrada</a></p>` : "";
+  $("panel").innerHTML = mapa || wikt
+    ? `<p class="meta">Búsqueda</p><h2>${esc(palabra)}</h2>${mapa}${wikt}`
     : `<p class="meta">Búsqueda</p><h2>${esc(palabra)}</h2>
        <p>No figura como regionalismo de ningún país en nuestros datos. Puede ser una palabra general o estar sin documentar.</p>`;
 }

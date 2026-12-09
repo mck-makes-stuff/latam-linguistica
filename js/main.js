@@ -14,6 +14,13 @@ const porId = new Map(conceptos.map((c) => [c.id, c]));
 const indiceLemas = new Map(Object.entries(lemas).map(([l, p]) => [normalizar(l), { lema: l, paises: p }]));
 const vistas = new Map(conceptos.map((c) => [c.id, vistaConcepto(c)]));
 const parecidos = similitudes(vistas);
+// El buscador también encuentra las palabras del mapa (incluidas las que reunió el equipo)
+const indiceMapa = new Map();
+for (const c of conceptos) for (const v of vistas.get(c.id).variantes) {
+  const k = normalizar(v.forma);
+  if (!indiceMapa.has(k)) indiceMapa.set(k, []);
+  indiceMapa.get(k).push({ concepto: c, v });
+}
 configurarPanel({ nombres, generado, fuentesWeb });
 
 // --- Botones de concepto, agrupados por cuánto distinguen a los países ------
@@ -49,6 +56,12 @@ limpiar.addEventListener("click", () => { buscador.value = ""; actualizar({ modo
 
 // --- Clic en una palabra (leyenda o panel) ---------------------------------
 document.addEventListener("click", (ev) => {
+  const ir = ev.target.closest("[data-ir-concepto]");
+  if (ir) {
+    buscador.value = "";
+    actualizar({ modo: "concepto", concepto: ir.dataset.irConcepto, variante: ir.dataset.irVariante, pais: null, palabra: null });
+    return;
+  }
   const b = ev.target.closest("[data-variante]");
   if (!b) return;
   const v = b.dataset.variante;
@@ -75,10 +88,11 @@ function render() {
 
   if (estado.modo === "palabra") {
     const hallado = indiceLemas.get(normalizar(estado.palabra));
-    const marcados = new Set(hallado?.paises || []);
+    const enMapa = indiceMapa.get(normalizar(estado.palabra)) || [];
+    const marcados = new Set([...(hallado?.paises || []), ...enMapa.flatMap((m) => m.v.paises)]);
     document.getElementById("titular-concepto").textContent = estado.palabra;
     pintar({ relleno: (iso) => (marcados.has(iso) ? colorTono(1) : null), etiqueta: () => null, activo: estado.pais, resaltados: null });
-    fichaPalabra(hallado?.lema || estado.palabra, hallado?.paises);
+    fichaPalabra(enMapa[0]?.v.forma || hallado?.lema || estado.palabra, hallado?.paises, enMapa);
     leyenda.innerHTML = `<span class="leyenda-nota"><span class="muestra" style="background:${colorTono(1)}"></span>marcada como regional</span>
       <span class="leyenda-nota"><span class="muestra rayada"></span>sin marca</span>`;
     return;
