@@ -51,6 +51,8 @@ export function bloqueEtimologia(v) {
   const provisional = /por verificar/i.test(et.fuente || "");
   const cita = et.fuente === "Wikcionario"
     ? `Fuente: «${esc(v.forma)}», sección Etimología, en <em>Wikcionario</em>. <a href="${esc(et.url)}" target="_blank" rel="noopener">Ver</a>`
+    : et.fuente === "Wiktionary"
+    ? `Fuente: «${esc(v.forma)}», sección Etymology, en <em>Wiktionary</em> (en inglés). <a href="${esc(et.url)}" target="_blank" rel="noopener">Ver</a>`
     : et.url ? `Fuente: ${esc(et.fuente)}. <a href="${esc(et.url)}" target="_blank" rel="noopener">Ver</a>` : `Fuente: ${esc(et.fuente || "")}`;
   return `<div class="etimologia"><span class="grupo">${muestraGrupo(g)}${esc(ORIGENES[g].nombre)}</span>
     <p style="margin:.3rem 0">${esc(et.texto)}</p>
@@ -84,7 +86,7 @@ export function fichaConcepto(concepto, vista) {
     <p class="meta">Concepto · ${esc(concepto.campo)}</p>
     <h2>${esc(concepto.concepto)}</h2>
     <p>${esc(concepto.definicion)}</p>
-    <p class="fuente">Poder para distinguir países: <strong>${nivel}/100</strong> · <a href="acerca.html#funciona">cómo se calcula</a></p>
+    <p class="fuente">Poder para distinguir países: <strong>${nivel}/100</strong></p>
     ${ctx.vista === "origen" ? historia(vista, true) : ""}
     <h3>${vista.variantes.length} palabras registradas</h3>
     <ul>${filas || "<li>Sin datos todavía.</li>"}</ul>

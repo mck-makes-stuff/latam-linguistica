@@ -103,6 +103,537 @@
       "grupo": "formacion",
       "lengua": "",
       "fuente": "Nota editorial (por verificar)"
+    },
+    "canchita": {
+      "texto": "Diminutivo de «cancha».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=canchita&oldid=95877166#Spanish",
+      "revid": 95877166,
+      "fecha": "2026-11-28"
+    },
+    "chamito": {
+      "texto": "Diminutivo de «chamo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chamito&oldid=93013073#Spanish",
+      "revid": 93013073,
+      "fecha": "2026-09-29"
+    },
+    "banderita": {
+      "texto": "Diminutivo de «bandera».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=banderita&oldid=94547309#Spanish",
+      "revid": 94547309,
+      "fecha": "2026-10-28"
+    },
+    "muchachito": {
+      "texto": "Diminutivo de «muchacho».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=muchachito&oldid=93153712#Spanish",
+      "revid": 93153712,
+      "fecha": "2026-09-30"
+    },
+    "mijito": {
+      "texto": "Diminutivo de «mijo» («mi hijo»).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=mijito&oldid=93153633#Spanish",
+      "revid": 93153633,
+      "fecha": "2026-09-30"
+    },
+    "pajita": {
+      "texto": "Diminutivo de «paja».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pajita&oldid=92362865#Spanish",
+      "revid": 92362865,
+      "fecha": "2026-08-27"
+    },
+    "pitillo": {
+      "texto": "Diminutivo de «pito».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pitillo&oldid=91708884#Spanish",
+      "revid": 91708884,
+      "fecha": "2026-07-25"
+    },
+    "rapidito": {
+      "texto": "Diminutivo de «rápido».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=rapidito&oldid=93154282#Spanish",
+      "revid": 93154282,
+      "fecha": "2026-09-30"
+    },
+    "papacito": {
+      "texto": "Diminutivo de «papá».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=papacito&oldid=93153899#Spanish",
+      "revid": 93153899,
+      "fecha": "2026-09-30"
+    },
+    "chiquillo": {
+      "texto": "Diminutivo de «chico».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chiquillo&oldid=93151557#Spanish",
+      "revid": 93151557,
+      "fecha": "2026-09-30"
+    },
+    "feúcho": {
+      "texto": "De «feo», con el sufijo despectivo «-ucho».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fe%C3%BAcho&oldid=91538002#Spanish",
+      "revid": 91538002,
+      "fecha": "2026-07-09"
+    },
+    "fiestón": {
+      "texto": "Aumentativo de «fiesta».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fiest%C3%B3n&oldid=93152690#Spanish",
+      "revid": 93152690,
+      "fecha": "2026-09-30"
+    },
+    "perrón": {
+      "texto": "Aumentativo de «perro».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=perr%C3%B3n&oldid=93154032#Spanish",
+      "revid": 93154032,
+      "fecha": "2026-09-30"
+    },
+    "vergón": {
+      "texto": "Aumentativo de «verga».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=verg%C3%B3n&oldid=93794920#Spanish",
+      "revid": 93794920,
+      "fecha": "2026-10-24"
+    },
+    "reventón": {
+      "texto": "De «reventar», con el sufijo «-ón».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=revent%C3%B3n&oldid=93154400#Spanish",
+      "revid": 93154400,
+      "fecha": "2026-09-30"
+    },
+    "huevón": {
+      "texto": "De «huevo» («testículo»), con el sufijo «-ón».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=huev%C3%B3n&oldid=95868606#Spanish",
+      "revid": 95868606,
+      "fecha": "2026-11-27"
+    },
+    "ahuevonado": {
+      "texto": "De «huevón», con «a-» y «-ado».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=ahuevonado&oldid=95848762#Spanish",
+      "revid": 95848762,
+      "fecha": "2026-11-25"
+    },
+    "padrísimo": {
+      "texto": "Superlativo de «padre».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=padr%C3%ADsimo&oldid=91274015#Spanish",
+      "revid": 91274015,
+      "fecha": "2026-06-15"
+    },
+    "molón": {
+      "texto": "De «molar» («gustar»), con el sufijo «-ón».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=mol%C3%B3n&oldid=94562975#Spanish",
+      "revid": 94562975,
+      "fecha": "2026-10-28"
+    },
+    "boludo": {
+      "texto": "De «bola», con el sufijo «-udo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=boludo&oldid=92532791#Spanish",
+      "revid": 92532791,
+      "fecha": "2026-09-09"
+    },
+    "pelotudo": {
+      "texto": "De «pelota» («testículo»), con el sufijo «-udo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pelotudo&oldid=92963593#Spanish",
+      "revid": 92963593,
+      "fecha": "2026-09-28"
+    },
+    "baboso": {
+      "texto": "De «baba», con el sufijo «-oso».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=baboso&oldid=95967750#Spanish",
+      "revid": 95967750,
+      "fecha": "2026-11-30"
+    },
+    "fachero": {
+      "texto": "De «facha» («aspecto»), con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fachero&oldid=93152654#Spanish",
+      "revid": 93152654,
+      "fecha": "2026-09-30"
+    },
+    "boletero": {
+      "texto": "De «boleto», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=boletero&oldid=91312928#Spanish",
+      "revid": 91312928,
+      "fecha": "2026-06-17"
+    },
+    "palero": {
+      "texto": "De «palo», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=palero&oldid=91276518#Spanish",
+      "revid": 91276518,
+      "fecha": "2026-06-15"
+    },
+    "florero": {
+      "texto": "De «flor», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=florero&oldid=92362986#Spanish",
+      "revid": 92362986,
+      "fecha": "2026-08-27"
+    },
+    "fulero": {
+      "texto": "De «ful», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fulero&oldid=91281782#Spanish",
+      "revid": 91281782,
+      "fecha": "2026-06-15"
+    },
+    "lapicero": {
+      "texto": "De «lápiz», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=lapicero&oldid=91263657#Spanish",
+      "revid": 91263657,
+      "fecha": "2026-06-15"
+    },
+    "pistear": {
+      "texto": "De «pisto», con el sufijo «-ear».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pistear&oldid=93745667#Spanish",
+      "revid": 93745667,
+      "fecha": "2026-10-19"
+    },
+    "atorrante": {
+      "texto": "De «atorrar», con el sufijo «-ante».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=atorrante&oldid=91271373#Spanish",
+      "revid": 91271373,
+      "fecha": "2026-06-15"
+    },
+    "copado": {
+      "texto": "De «copar», con el sufijo «-ado».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=copado&oldid=93151729#Spanish",
+      "revid": 93151729,
+      "fecha": "2026-09-30"
+    },
+    "zopenco": {
+      "texto": "De «zopo», con el sufijo «-enco».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=zopenco&oldid=91269185#Spanish",
+      "revid": 91269185,
+      "fecha": "2026-06-15"
+    },
+    "compañero": {
+      "texto": "De «compaña» («compañía»), con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=compa%C3%B1ero&oldid=83234315#Spanish",
+      "revid": 83234315,
+      "fecha": "2025-01-02"
+    },
+    "muchacho": {
+      "texto": "De la forma antigua «mochacho», formada sobre «mozo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=muchacho&oldid=91568099#Spanish",
+      "revid": 91568099,
+      "fecha": "2026-07-11"
+    },
+    "minibús": {
+      "texto": "De «mini-» y «bus».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=minib%C3%BAs&oldid=91266495#Spanish",
+      "revid": 91266495,
+      "fecha": "2026-06-15"
+    },
+    "comemierda": {
+      "texto": "Compuesto de «comer» y «mierda».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=comemierda&oldid=73448095#Spanish",
+      "revid": 73448095,
+      "fecha": "2023-06-16"
+    },
+    "comemoco": {
+      "texto": "Compuesto de «comer» y «moco».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=comemoco&oldid=90131896#Spanish",
+      "revid": 90131896,
+      "fecha": "2026-04-13"
+    },
+    "gilipollas": {
+      "texto": "Compuesto de «gilí» («tonto») y «polla».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=gilipollas&oldid=95451063#Spanish",
+      "revid": 95451063,
+      "fecha": "2026-11-07"
+    },
+    "gil": {
+      "texto": "Acortamiento de «gilí».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=gil&oldid=95709546#Spanish",
+      "revid": 95709546,
+      "fecha": "2026-11-19"
+    },
+    "chango": {
+      "texto": "Acortamiento de «machango».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chango&oldid=93026531#Spanish",
+      "revid": 93026531,
+      "fecha": "2026-09-29"
+    },
+    "cheve": {
+      "texto": "Alteración de «cerveza».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=cheve&oldid=92319871#Spanish",
+      "revid": 92319871,
+      "fecha": "2026-08-26"
+    },
+    "güey": {
+      "texto": "Variante de «buey».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=g%C3%BCey&oldid=95663549#Spanish",
+      "revid": 95663549,
+      "fecha": "2026-11-16"
+    },
+    "gomía": {
+      "texto": "«Amigo» con las sílabas al revés (vesre).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=gom%C3%ADa&oldid=70818358#Spanish",
+      "revid": 70818358,
+      "fecha": "2023-01-12"
+    },
+    "garca": {
+      "texto": "«Cagar» con las sílabas al revés (vesre).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=garca&oldid=83166143#Spanish",
+      "revid": 83166143,
+      "fecha": "2024-12-29"
+    },
+    "tuani": {
+      "texto": "Forma en malespín (juego de cambiar letras) de «bueno».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=tuani&oldid=91738165#Spanish",
+      "revid": 91738165,
+      "fecha": "2026-07-28"
+    },
+    "tuanis": {
+      "texto": "Plural de «tuani», forma en malespín de «bueno».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=tuanis&oldid=91738168#Spanish",
+      "revid": 91738168,
+      "fecha": "2026-07-28"
+    },
+    "jale": {
+      "texto": "De «jalar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=jale&oldid=93661446#Spanish",
+      "revid": 93661446,
+      "fecha": "2026-10-18"
+    },
+    "joda": {
+      "texto": "De «joder».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=joda&oldid=91256582#Spanish",
+      "revid": 91256582,
+      "fecha": "2026-06-15"
+    },
+    "jangueo": {
+      "texto": "De «janguear».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=jangueo&oldid=92011485#Spanish",
+      "revid": 92011485,
+      "fecha": "2026-08-15"
+    },
+    "manduca": {
+      "texto": "De «manducar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=manduca&oldid=92096790#Spanish",
+      "revid": 92096790,
+      "fecha": "2026-08-21"
+    },
+    "arranque": {
+      "texto": "De «arrancar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=arranque&oldid=91256072#Spanish",
+      "revid": 91256072,
+      "fecha": "2026-06-15"
+    },
+    "marcha": {
+      "texto": "De «marchar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=marcha&oldid=95865677#Spanish",
+      "revid": 95865677,
+      "fecha": "2026-11-27"
+    },
+    "peda": {
+      "texto": "De «pedo» («borrachera»).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=peda&oldid=95879196#Spanish",
+      "revid": 95879196,
+      "fecha": "2026-11-28"
+    },
+    "asado": {
+      "texto": "De «asar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=asado&oldid=93677862#Spanish",
+      "revid": 93677862,
+      "fecha": "2026-10-19"
+    },
+    "chavalo": {
+      "texto": "De «chaval».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chavalo&oldid=93018243#Spanish",
+      "revid": 93018243,
+      "fecha": "2026-09-29"
+    },
+    "reventado": {
+      "texto": "De «reventar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=reventado&oldid=70456012#Spanish",
+      "revid": 70456012,
+      "fecha": "2022-12-19"
+    },
+    "zarpado": {
+      "texto": "Participio de «zarpar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=zarpado&oldid=95675176#Spanish",
+      "revid": 95675176,
+      "fecha": "2026-11-18"
+    },
+    "pintón": {
+      "texto": "De «pintar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pint%C3%B3n&oldid=91867546#Spanish",
+      "revid": 91867546,
+      "fecha": "2026-08-07"
+    },
+    "cuático": {
+      "texto": "De «coa», la jerga del hampa chilena.",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=cu%C3%A1tico&oldid=95878345#Spanish",
+      "revid": 95878345,
+      "fecha": "2026-11-28"
     }
   }
 }

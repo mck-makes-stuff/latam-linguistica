@@ -46,6 +46,13 @@ def main():
         entradas.append((f"wikcionario {clave(forma)}",
                          f'Wikcionario. «{forma}». <i>Wikcionario, el diccionario libre</i>. '
                          f'Revisión {r["revid"]}, {fecha(r["fecha"])}. Consultado el {consultado_wikt}. {enlace(url)}.'))
+    # Etimologías tomadas del Wiktionary en inglés (data/etimologias_manual.json)
+    manual = json.loads((RAIZ / "data/etimologias_manual.json").read_text())["etimologias"]
+    for forma, e in manual.items():
+        if e.get("fuente") == "Wiktionary":
+            entradas.append((f"wiktionary {clave(forma)}",
+                             f'Wiktionary. «{forma}». <i>Wiktionary, the free dictionary</i>. '
+                             f'Revisión {e["revid"]}, {fecha(e["fecha"])}. Consultado el {fecha("2026-12-09")}. {enlace(e["url"])}.'))
     entradas.sort(key=lambda e: e[0])
 
     html = ('<ol class="biblio">\n'

@@ -7,6 +7,8 @@ Cambios importantes del sitio, del más reciente al más antiguo. El detalle de 
 - La sección «Reflexión» de `acerca.html` ya no es un marcador: tiene las reflexiones de Christian, Natalia, Elan y Gail, cada una con su nombre como subtítulo. El texto es el de cada persona, sin corregir.
 - Juego: la partida se guarda en el navegador (`localStorage`, clave `juego-partida`) después de cada jugada. Cambiar de pestaña o volver otro día no la borra; sólo se empieza de cero con el botón «Reiniciar» (junto al marcador) o con «Jugar otra vez» al final. Si los datos cambian y la partida guardada ya no encaja, empieza una nueva.
 - Orígenes: «De origen incierto» (del Wikcionario) pasa a «Origen incierto», con la misma forma que «Origen sin documentar». Se quitaron también restos de puntuación al final de algunas etimologías («. :.», «..»).
+- Orígenes: 59 palabras «sin documentar» que son derivados, compuestos, acortamientos o vesre (*canchita*, *pajita*, *fiestón*, *huevón*, *gomía*…) tienen ahora su formación, tomada de la sección *Etymology* del Wiktionary en inglés y citada con la revisión exacta (`data/etimologias_manual.json`, `fuente: "Wiktionary"`; también en la bibliografía). Sólo se añadieron las que tienen fuente; el DLE no se pudo consultar (bloquea las consultas automáticas). Quedan 240 palabras sin documentar.
+- Panel del concepto: se quitó el enlace «cómo se calcula», que llevaba a una sección que ya no explica el cálculo.
 
 ## 7 de diciembre de 2026 · Juego, palabras validadas por el equipo y encabezado nuevo
 

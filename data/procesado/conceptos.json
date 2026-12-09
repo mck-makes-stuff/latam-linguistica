@@ -662,7 +662,15 @@
     },
     {
      "forma": "tuanis",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Plural de «tuani», forma en malespín de «bueno».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=tuanis&oldid=91738168#Spanish",
+      "revid": 91738168,
+      "fecha": "2026-07-28"
+     },
      "paises": [
       "CRI",
       "NIC"
@@ -2002,7 +2010,15 @@
     },
     {
      "forma": "tuani",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Forma en malespín (juego de cambiar letras) de «bueno».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=tuani&oldid=91738165#Spanish",
+      "revid": 91738165,
+      "fecha": "2026-07-28"
+     },
      "paises": [
       "NIC"
      ],
@@ -2083,7 +2099,15 @@
     },
     {
      "forma": "copado",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «copar», con el sufijo «-ado».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=copado&oldid=93151729#Spanish",
+      "revid": 93151729,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "ARG",
       "URY"
@@ -2329,7 +2353,15 @@
     },
     {
      "forma": "zarpado",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Participio de «zarpar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=zarpado&oldid=95675176#Spanish",
+      "revid": 95675176,
+      "fecha": "2026-11-18"
+     },
      "paises": [
       "ARG"
      ],
@@ -2761,7 +2793,15 @@
     },
     {
      "forma": "cuático",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «coa», la jerga del hampa chilena.",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=cu%C3%A1tico&oldid=95878345#Spanish",
+      "revid": 95878345,
+      "fecha": "2026-11-28"
+     },
      "paises": [
       "CHL"
      ],
@@ -3376,7 +3416,15 @@
     },
     {
      "forma": "vergón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Aumentativo de «verga».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=verg%C3%B3n&oldid=93794920#Spanish",
+      "revid": 93794920,
+      "fecha": "2026-10-24"
+     },
      "paises": [
       "SLV"
      ],
@@ -3651,7 +3699,15 @@
     },
     {
      "forma": "molón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «molar» («gustar»), con el sufijo «-ón».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=mol%C3%B3n&oldid=94562975#Spanish",
+      "revid": 94562975,
+      "fecha": "2026-10-28"
+     },
      "paises": [
       "ESP"
      ],
@@ -3818,7 +3874,15 @@
     },
     {
      "forma": "padrísimo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Superlativo de «padre».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=padr%C3%ADsimo&oldid=91274015#Spanish",
+      "revid": 91274015,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "MEX"
      ],
@@ -3893,7 +3957,15 @@
     },
     {
      "forma": "perrón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Aumentativo de «perro».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=perr%C3%B3n&oldid=93154032#Spanish",
+      "revid": 93154032,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "MEX"
      ],
@@ -6635,7 +6707,15 @@
     },
     {
      "forma": "boludo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «bola», con el sufijo «-udo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=boludo&oldid=92532791#Spanish",
+      "revid": 92532791,
+      "fecha": "2026-09-09"
+     },
      "paises": [
       "ARG"
      ],
@@ -6785,13 +6865,13 @@
     {
      "forma": "huevón",
      "etimologia": {
-      "texto": "De «huevo» y el sufijo «-ón».",
-      "codigo": "sufijo",
+      "texto": "De «huevo» («testículo»), con el sufijo «-ón».",
       "grupo": "formacion",
       "lengua": "",
-      "etimo": "",
-      "fuente": "Wikcionario",
-      "url": "https://es.wiktionary.org/wiki/huev%C3%B3n#Etimología"
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=huev%C3%B3n&oldid=95868606#Spanish",
+      "revid": 95868606,
+      "fecha": "2026-11-27"
      },
      "paises": [
       "CHL"
@@ -7586,7 +7666,15 @@
     },
     {
      "forma": "gomía",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "«Amigo» con las sílabas al revés (vesre).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=gom%C3%ADa&oldid=70818358#Spanish",
+      "revid": 70818358,
+      "fecha": "2023-01-12"
+     },
      "paises": [
       "ARG",
       "URY"
@@ -8274,7 +8362,15 @@
     },
     {
      "forma": "mijito",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «mijo» («mi hijo»).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=mijito&oldid=93153633#Spanish",
+      "revid": 93153633,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "COL",
       "DOM",
@@ -9709,7 +9805,15 @@
     },
     {
      "forma": "güey",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Variante de «buey».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=g%C3%BCey&oldid=95663549#Spanish",
+      "revid": 95663549,
+      "fecha": "2026-11-16"
+     },
      "paises": [
       "MEX"
      ],
@@ -10027,7 +10131,15 @@
     },
     {
      "forma": "compañero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «compaña» («compañía»), con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=compa%C3%B1ero&oldid=83234315#Spanish",
+      "revid": 83234315,
+      "fecha": "2025-01-02"
+     },
      "paises": [
       "PRY",
       "URY"
@@ -12095,7 +12207,15 @@
     },
     {
      "forma": "chiquillo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «chico».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chiquillo&oldid=93151557#Spanish",
+      "revid": 93151557,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "CHL",
       "CRI",
@@ -12760,7 +12880,15 @@
     },
     {
      "forma": "chango",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Acortamiento de «machango».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chango&oldid=93026531#Spanish",
+      "revid": 93026531,
+      "fecha": "2026-09-29"
+     },
      "paises": [
       "ARG",
       "BOL",
@@ -13182,7 +13310,15 @@
     },
     {
      "forma": "muchacho",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De la forma antigua «mochacho», formada sobre «mozo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=muchacho&oldid=91568099#Spanish",
+      "revid": 91568099,
+      "fecha": "2026-07-11"
+     },
      "paises": [
       "CUB",
       "DOM",
@@ -14069,7 +14205,15 @@
     },
     {
      "forma": "muchachito",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «muchacho».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=muchachito&oldid=93153712#Spanish",
+      "revid": 93153712,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "DOM"
      ],
@@ -14670,7 +14814,15 @@
     },
     {
      "forma": "chavalo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «chaval».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chavalo&oldid=93018243#Spanish",
+      "revid": 93018243,
+      "fecha": "2026-09-29"
+     },
      "paises": [
       "HND",
       "NIC"
@@ -15140,7 +15292,15 @@
     },
     {
      "forma": "chamito",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «chamo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=chamito&oldid=93013073#Spanish",
+      "revid": 93013073,
+      "fecha": "2026-09-29"
+     },
      "paises": [
       "VEN"
      ],
@@ -15214,7 +15374,15 @@
    "variantes": [
     {
      "forma": "boludo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «bola», con el sufijo «-udo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=boludo&oldid=92532791#Spanish",
+      "revid": 92532791,
+      "fecha": "2026-09-09"
+     },
      "paises": [
       "ARG",
       "BOL",
@@ -15486,7 +15654,15 @@
     },
     {
      "forma": "pelotudo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «pelota» («testículo»), con el sufijo «-udo».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pelotudo&oldid=92963593#Spanish",
+      "revid": 92963593,
+      "fecha": "2026-09-28"
+     },
      "paises": [
       "ARG",
       "URY"
@@ -15549,7 +15725,15 @@
     },
     {
      "forma": "gil",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Acortamiento de «gilí».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=gil&oldid=95709546#Spanish",
+      "revid": 95709546,
+      "fecha": "2026-11-19"
+     },
      "paises": [
       "ARG",
       "BOL",
@@ -17027,7 +17211,15 @@
     },
     {
      "forma": "huevón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «huevo» («testículo»), con el sufijo «-ón».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=huev%C3%B3n&oldid=95868606#Spanish",
+      "revid": 95868606,
+      "fecha": "2026-11-27"
+     },
      "paises": [
       "CHL",
       "COL",
@@ -17269,7 +17461,15 @@
     },
     {
      "forma": "ahuevonado",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «huevón», con «a-» y «-ado».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=ahuevonado&oldid=95848762#Spanish",
+      "revid": 95848762,
+      "fecha": "2026-11-25"
+     },
      "paises": [
       "CHL"
      ],
@@ -17819,7 +18019,15 @@
     },
     {
      "forma": "baboso",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «baba», con el sufijo «-oso».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=baboso&oldid=95967750#Spanish",
+      "revid": 95967750,
+      "fecha": "2026-11-30"
+     },
      "paises": [
       "CRI",
       "GTM",
@@ -18126,7 +18334,15 @@
     },
     {
      "forma": "comemierda",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Compuesto de «comer» y «mierda».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=comemierda&oldid=73448095#Spanish",
+      "revid": 73448095,
+      "fecha": "2023-06-16"
+     },
      "paises": [
       "CUB"
      ],
@@ -18197,7 +18413,15 @@
     },
     {
      "forma": "comemoco",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Compuesto de «comer» y «moco».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=comemoco&oldid=90131896#Spanish",
+      "revid": 90131896,
+      "fecha": "2026-04-13"
+     },
      "paises": [
       "CUB"
      ],
@@ -18819,7 +19043,15 @@
     },
     {
      "forma": "gilipollas",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Compuesto de «gilí» («tonto») y «polla».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=gilipollas&oldid=95451063#Spanish",
+      "revid": 95451063,
+      "fecha": "2026-11-07"
+     },
      "paises": [
       "ESP"
      ],
@@ -19374,7 +19606,15 @@
     },
     {
      "forma": "güey",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Variante de «buey».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=g%C3%BCey&oldid=95663549#Spanish",
+      "revid": 95663549,
+      "fecha": "2026-11-16"
+     },
      "paises": [
       "MEX",
       "NIC",
@@ -19527,7 +19767,15 @@
     },
     {
      "forma": "zopenco",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «zopo», con el sufijo «-enco».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=zopenco&oldid=91269185#Spanish",
+      "revid": 91269185,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "MEX"
      ],
@@ -23740,7 +23988,15 @@
     },
     {
      "forma": "joda",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «joder».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=joda&oldid=91256582#Spanish",
+      "revid": 91256582,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "ARG",
       "PRY",
@@ -24366,7 +24622,15 @@
     },
     {
      "forma": "reventón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «reventar», con el sufijo «-ón».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=revent%C3%B3n&oldid=93154400#Spanish",
+      "revid": 93154400,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "MEX"
      ],
@@ -25003,7 +25267,15 @@
     },
     {
      "forma": "fiestón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Aumentativo de «fiesta».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fiest%C3%B3n&oldid=93152690#Spanish",
+      "revid": 93152690,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "CRI",
       "ESP",
@@ -25647,7 +25919,15 @@
     },
     {
      "forma": "jangueo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «janguear».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=jangueo&oldid=92011485#Spanish",
+      "revid": 92011485,
+      "fecha": "2026-08-15"
+     },
      "paises": [
       "PRI"
      ],
@@ -26162,7 +26442,15 @@
     },
     {
      "forma": "marcha",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «marchar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=marcha&oldid=95865677#Spanish",
+      "revid": 95865677,
+      "fecha": "2026-11-27"
+     },
      "paises": [
       "ESP"
      ],
@@ -26258,7 +26546,15 @@
     },
     {
      "forma": "peda",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «pedo» («borrachera»).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=peda&oldid=95879196#Spanish",
+      "revid": 95879196,
+      "fecha": "2026-11-28"
+     },
      "paises": [
       "MEX"
      ],
@@ -26481,7 +26777,15 @@
     },
     {
      "forma": "arranque",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «arrancar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=arranque&oldid=91256072#Spanish",
+      "revid": 91256072,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "PAN"
      ],
@@ -26692,7 +26996,15 @@
    "variantes": [
     {
      "forma": "fachero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «facha» («aspecto»), con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fachero&oldid=93152654#Spanish",
+      "revid": 93152654,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "ARG",
       "PRY",
@@ -26763,7 +27075,15 @@
     },
     {
      "forma": "pintón",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «pintar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pint%C3%B3n&oldid=91867546#Spanish",
+      "revid": 91867546,
+      "fecha": "2026-08-07"
+     },
      "paises": [
       "ARG",
       "URY"
@@ -27785,7 +28105,15 @@
     },
     {
      "forma": "papacito",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «papá».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=papacito&oldid=93153899#Spanish",
+      "revid": 93153899,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "COL",
       "MEX",
@@ -28350,7 +28678,15 @@
     },
     {
      "forma": "reventado",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «reventar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=reventado&oldid=70456012#Spanish",
+      "revid": 70456012,
+      "fecha": "2022-12-19"
+     },
      "paises": [
       "CRI"
      ],
@@ -29563,7 +29899,15 @@
     },
     {
      "forma": "canchita",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «cancha».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=canchita&oldid=95877166#Spanish",
+      "revid": 95877166,
+      "fecha": "2026-11-28"
+     },
      "paises": [
       "PER"
      ],
@@ -32181,7 +32525,15 @@
     },
     {
      "forma": "minibús",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «mini-» y «bus».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=minib%C3%BAs&oldid=91266495#Spanish",
+      "revid": 91266495,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "BOL",
       "DOM"
@@ -32391,7 +32743,15 @@
     },
     {
      "forma": "banderita",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «bandera».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=banderita&oldid=94547309#Spanish",
+      "revid": 94547309,
+      "fecha": "2026-10-28"
+     },
      "paises": [
       "DOM"
      ],
@@ -32451,7 +32811,15 @@
     },
     {
      "forma": "rapidito",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «rápido».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=rapidito&oldid=93154282#Spanish",
+      "revid": 93154282,
+      "fecha": "2026-09-30"
+     },
      "paises": [
       "HND"
      ],
@@ -33794,7 +34162,15 @@
     },
     {
      "forma": "jale",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «jalar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=jale&oldid=93661446#Spanish",
+      "revid": 93661446,
+      "fecha": "2026-10-18"
+     },
      "paises": [
       "MEX"
      ],
@@ -36223,7 +36599,15 @@
     },
     {
      "forma": "cheve",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Alteración de «cerveza».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=cheve&oldid=92319871#Spanish",
+      "revid": 92319871,
+      "fecha": "2026-08-26"
+     },
      "paises": [
       "GTM",
       "MEX",
@@ -36649,7 +37033,15 @@
    "variantes": [
     {
      "forma": "fulero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «ful», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fulero&oldid=91281782#Spanish",
+      "revid": 91281782,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "ARG",
       "BOL",
@@ -37329,7 +37721,15 @@
     },
     {
      "forma": "feúcho",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «feo», con el sufijo despectivo «-ucho».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=fe%C3%BAcho&oldid=91538002#Spanish",
+      "revid": 91538002,
+      "fecha": "2026-07-09"
+     },
      "paises": [
       "CHL",
       "ESP"
@@ -41184,7 +41584,15 @@
     },
     {
      "forma": "asado",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «asar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=asado&oldid=93677862#Spanish",
+      "revid": 93677862,
+      "fecha": "2026-10-19"
+     },
      "paises": [
       "PER"
      ],
@@ -42308,7 +42716,15 @@
     },
     {
      "forma": "manduca",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «manducar».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=manduca&oldid=92096790#Spanish",
+      "revid": 92096790,
+      "fecha": "2026-08-21"
+     },
      "paises": [
       "ESP"
      ],
@@ -42642,7 +43058,15 @@
     },
     {
      "forma": "lapicero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «lápiz», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=lapicero&oldid=91263657#Spanish",
+      "revid": 91263657,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "CHL",
       "CRI",
@@ -43018,7 +43442,15 @@
    "variantes": [
     {
      "forma": "pajita",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «paja».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pajita&oldid=92362865#Spanish",
+      "revid": 92362865,
+      "fecha": "2026-08-27"
+     },
      "paises": [
       "ARG",
       "CHL",
@@ -43155,7 +43587,15 @@
     },
     {
      "forma": "pitillo",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "Diminutivo de «pito».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pitillo&oldid=91708884#Spanish",
+      "revid": 91708884,
+      "fecha": "2026-07-25"
+     },
      "paises": [
       "COL",
       "CUB",
@@ -45886,7 +46326,15 @@
     },
     {
      "forma": "pistear",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «pisto», con el sufijo «-ear».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=pistear&oldid=93745667#Spanish",
+      "revid": 93745667,
+      "fecha": "2026-10-19"
+     },
      "paises": [
       "MEX"
      ],
@@ -47045,7 +47493,15 @@
    "variantes": [
     {
      "forma": "boletero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «boleto», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=boletero&oldid=91312928#Spanish",
+      "revid": 91312928,
+      "fecha": "2026-06-17"
+     },
      "paises": [
       "PRY"
      ],
@@ -47097,7 +47553,15 @@
     },
     {
      "forma": "garca",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "«Cagar» con las sílabas al revés (vesre).",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=garca&oldid=83166143#Spanish",
+      "revid": 83166143,
+      "fecha": "2024-12-29"
+     },
      "paises": [
       "PRY"
      ],
@@ -47157,7 +47621,15 @@
     },
     {
      "forma": "atorrante",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «atorrar», con el sufijo «-ante».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=atorrante&oldid=91271373#Spanish",
+      "revid": 91271373,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "PRY"
      ],
@@ -47297,7 +47769,15 @@
     },
     {
      "forma": "florero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «flor», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=florero&oldid=92362986#Spanish",
+      "revid": 92362986,
+      "fecha": "2026-08-27"
+     },
      "paises": [
       "PER"
      ],
@@ -47341,7 +47821,15 @@
     },
     {
      "forma": "palero",
-     "etimologia": null,
+     "etimologia": {
+      "texto": "De «palo», con el sufijo «-ero».",
+      "grupo": "formacion",
+      "lengua": "",
+      "fuente": "Wiktionary",
+      "url": "https://en.wiktionary.org/w/index.php?title=palero&oldid=91276518#Spanish",
+      "revid": 91276518,
+      "fecha": "2026-06-15"
+     },
      "paises": [
       "PER"
      ],
