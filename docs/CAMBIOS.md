@@ -2,6 +2,10 @@
 
 Cambios importantes del sitio, del más reciente al más antiguo. El detalle de cada uno está en el historial de git (`git log`).
 
+## 9 de diciembre de 2026 · Reflexiones del equipo
+
+- La sección «Reflexión» de `acerca.html` ya no es un marcador: tiene las reflexiones de Christian, Natalia, Elan y Gail, cada una con su nombre como subtítulo. El texto es el de cada persona, sin corregir.
+
 ## 7 de diciembre de 2026 · Juego, palabras validadas por el equipo y encabezado nuevo
 
 Trabajo hecho en la rama `juego-y-hoja-validada` (publicada desde esa rama mientras se revisaba) e incorporado a `main` por avance rápido (*fast-forward*, sin conflictos) en el commit `70e2979`. Después, la rama se borró y Pages volvió a publicarse sólo desde `main`.
